@@ -4,13 +4,14 @@ import { PartnerTiers } from "@/components/PartnerTiers";
 import { ProgramStory } from "@/components/ProgramStory";
 import { Faq } from "@/components/Faq";
 import { PROGRAM } from "@/data/program";
+import { withBasePath } from "@/lib/paths";
 
 export default function HomePage() {
   return (
     <main>
       <section className="relative min-h-screen overflow-hidden">
         <img
-          src="/assets/coach-play-03.jpg"
+          src={withBasePath("/assets/coach-play-03.jpg")}
           alt=""
           className="absolute inset-0 h-full w-full object-cover object-[center_62%] opacity-40 grayscale"
         />

@@ -5,6 +5,7 @@ import { ListingDisclaimer } from "@/components/ListingDisclaimer";
 import { PartnerDirectory } from "@/components/PartnerDirectory";
 import { JUNIOR_LISTINGS } from "@/data/listings-data";
 import { PROGRAM } from "@/data/program";
+import { withBasePath } from "@/lib/paths";
 
 export const metadata: Metadata = {
   title: "ユース・アカデミー世代",
@@ -17,7 +18,7 @@ export default function JuniorPage() {
     <main className="pt-24">
       <section className="relative overflow-hidden px-5 py-20 md:px-10">
         <img
-          src="/assets/coach-play-02.jpg"
+          src={withBasePath("/assets/coach-play-02.jpg")}
           alt=""
           className="absolute inset-0 h-full w-full object-cover opacity-20 grayscale"
         />

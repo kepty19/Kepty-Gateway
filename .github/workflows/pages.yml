@@ -29,9 +29,12 @@ jobs:
       - run: npm run build
         env:
           CI: true
+          NEXT_PUBLIC_BASE_PATH: /Kepty-Gateway
       - name: Prepare Pages files
         run: |
-          cp CNAME out/CNAME
+          if [ -f CNAME ]; then
+            cp CNAME out/CNAME
+          fi
           touch out/.nojekyll
       - name: Publish static site to main
         continue-on-error: true

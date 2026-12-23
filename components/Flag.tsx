@@ -1,3 +1,5 @@
+import { withBasePath } from "@/lib/paths";
+
 type Size = "sm" | "md" | "lg";
 
 const SIZE: Record<Size, string> = {
@@ -20,7 +22,7 @@ export function Flag({
       className={`relative inline-flex shrink-0 overflow-hidden rounded-[1px] bg-[#f4f4f4] ${SIZE[size]} ring-1 ring-gold/80 shadow-[0_0_18px_rgba(197,160,89,0.16)]`}
       title={name}
     >
-      <img src={`/flags/${code}.svg`} alt="" className="h-full w-full object-cover" />
+      <img src={withBasePath(`/flags/${code}.svg`)} alt="" className="h-full w-full object-cover" />
     </span>
   );
 }
