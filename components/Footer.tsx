@@ -8,7 +8,7 @@ export function Footer() {
         <div>
           <p className="kicker mb-3">Kepty Global Gateway</p>
           <p className="max-w-md text-sm leading-relaxed text-mute">
-            世界へ挑む、すべてのフットボーラーへ。
+            リアルな体験を、グローバルの場で。
           </p>
         </div>
         <div className="flex flex-wrap gap-x-8 gap-y-2 font-mincho text-[0.82rem] tracking-[0.06em] text-mute">

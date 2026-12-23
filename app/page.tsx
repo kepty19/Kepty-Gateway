@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { ConsultForm } from "@/components/ConsultForm";
 import { PartnerTiers } from "@/components/PartnerTiers";
-import { OriginValue } from "@/components/OriginValue";
+import { ProgramStory } from "@/components/ProgramStory";
 import { Faq } from "@/components/Faq";
+import { PROGRAM } from "@/data/program";
 
 export default function HomePage() {
   return (
@@ -18,27 +19,28 @@ export default function HomePage() {
           <p className="mb-7 max-w-full font-latin text-[0.78rem] font-medium uppercase tracking-[0.16em] text-gold sm:text-lg sm:tracking-[0.28em] md:text-2xl md:tracking-[0.34em]">
             Kepty Global Gateway
           </p>
+          <p className="mb-4 font-mincho text-sm tracking-[0.12em] text-gold md:text-base">{PROGRAM.name}</p>
           <h1 className="font-mincho text-[clamp(1.7rem,4.6vw,3.75rem)] leading-[1.35]">
-            世界へ挑む、
+            リアルな体験を、
             <br />
-            すべてのフットボーラーへ。
+            グローバルの場で。
           </h1>
           <p className="mt-6 max-w-2xl text-[1.05rem] leading-relaxed text-mute md:text-lg">
-            海外でプレーするために必要な情報と、
+            海外クラブの現場で問いを深め、
             <br className="hidden sm:block" />
-            現地につながる相談窓口を、一箇所に。
+            その経験を進路とキャリアへつなげる。
           </p>
         </div>
       </section>
 
-      <OriginValue />
+      <ProgramStory />
 
       <section className="px-5 py-24 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
           <p className="kicker mb-4">Choose your gate</p>
-          <h2 className="font-mincho text-3xl md:text-4xl">二つの扉</h2>
+          <h2 className="font-mincho text-3xl md:text-4xl">関連情報</h2>
           <p className="mb-12 mt-4 max-w-2xl text-sm leading-relaxed text-mute md:text-base">
-            プロ・大人世代と、ユース・アカデミー世代。目的に合うページをお選びください。
+            プロ・大人世代と、ユース・アカデミー世代。海外挑戦に関する情報ページです。
           </p>
           <div className="grid gap-4 md:grid-cols-2">
             <Link
@@ -63,7 +65,7 @@ export default function HomePage() {
                 ユース・アカデミー世代
               </h3>
               <p className="mt-4 text-sm leading-relaxed text-mute">
-                短期のサッカーイベントから長期のサッカー留学まで。海外に挑む若者に有益となる情報がここに。
+                グローバル キャリア探求プログラムに加え、短期イベントから長期留学までの関連情報を掲載しています。
               </p>
               <p className="mt-8 font-mincho text-[0.85rem] tracking-[0.08em] text-gold">
                 ユース・アカデミー世代のページへ →
@@ -86,7 +88,7 @@ export default function HomePage() {
 
       <ConsultForm
         title="質問・相談"
-        lede="海外挑戦について、お気軽にご相談ください。プロ・大人世代、ユース・アカデミー世代、共に、まずは非公開の個別相談から可能です。"
+        lede="グローバル キャリア探求プログラムについて、お気軽にご相談ください。小・中学生、高校生、大学生、保護者の方まで、まずは非公開の個別相談から可能です。"
         context="Gateway"
       />
       <Faq />

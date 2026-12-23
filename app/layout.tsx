@@ -12,14 +12,14 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Kepty Global Gateway | 世界へ挑む、すべてのフットボーラーへ",
+    default: "Kepty Global Gateway | グローバル キャリア探求プログラム",
     template: "%s | Kepty Global Gateway",
   },
   description:
-    "本気で海外を目指す選手のための、リアルなリーグ・移籍データベース。株式会社Kepty",
+    "海外クラブの現場でリアルな体験を積み、進路とキャリア形成へつなげるグローバル キャリア探求プログラム。株式会社Kepty",
   openGraph: {
     title: "Kepty Global Gateway",
-    description: "世界へ挑む、すべてのフットボーラーへ。",
+    description: "リアルな体験を、グローバルの場で。",
     url: SITE.url,
     siteName: SITE.name,
     images: [{ url: "/assets/hero-pitch.jpg" }],
