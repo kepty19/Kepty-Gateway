@@ -6,7 +6,7 @@ export function Footer() {
     <footer className="border-t border-gold/25 px-5 py-12 md:px-10">
       <div className="mx-auto flex max-w-page flex-col gap-10 md:flex-row md:justify-between">
         <div>
-          <p className="kicker mb-3">Kepty Global Gateway</p>
+          <p className="mb-3 font-mincho text-sm tracking-[0.08em] text-gold">Kepty Global Gateway</p>
           <p className="max-w-md text-sm leading-relaxed text-mute">
             リアルな体験を、グローバルの場で。
           </p>

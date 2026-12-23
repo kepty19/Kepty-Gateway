@@ -15,7 +15,6 @@ export default function ProPage() {
     <main className="pt-24">
       <section className="px-5 py-20 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
-          <p className="kicker mb-4">Professional & Academy</p>
           <h1 className="max-w-3xl font-mincho text-4xl leading-tight md:text-5xl">
             海外移籍は、今ここから。
           </h1>
@@ -33,7 +32,6 @@ export default function ProPage() {
 
       <section className="border-t border-gold/20 px-5 py-20 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
-          <p className="kicker mb-4">Companies, clubs & agents</p>
           <h2 className="mb-10 font-mincho text-3xl md:text-4xl">企業・クラブ・代理人</h2>
           <PartnerDirectory kind="pro" initialItems={PRO_LISTINGS} />
           <ListingDisclaimer />

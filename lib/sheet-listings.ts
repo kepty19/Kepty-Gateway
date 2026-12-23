@@ -114,7 +114,7 @@ export function uniqueCountries(items: ListingItem[]): string[] {
 }
 
 export const PERIOD_FILTERS = [
-  { id: "all", label: "All", match: "" },
+  { id: "all", label: "すべて", match: "" },
   { id: "short", label: "短期", match: "短期" },
   { id: "long", label: "長期", match: "長期" },
   { id: "year", label: "通年", match: "通年" },

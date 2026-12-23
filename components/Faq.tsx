@@ -21,7 +21,6 @@ export function Faq() {
   return (
     <section className="px-5 py-24 md:px-10">
       <div className="mx-auto max-w-page">
-        <p className="kicker mb-4">FAQ</p>
         <h2 className="font-mincho text-3xl md:text-4xl">よくある質問</h2>
         <div className="mt-12 border-t border-gold/25">
           {FAQS.map((item) => (

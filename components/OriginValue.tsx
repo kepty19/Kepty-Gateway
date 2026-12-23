@@ -73,7 +73,6 @@ export function OriginValue() {
   return (
     <section className="border-y border-gold/20 bg-navy/30 px-5 py-24 md:px-10">
       <div className="mx-auto min-w-0 max-w-page">
-        <p className="kicker mb-4">Why we exist</p>
         <h2 className="max-w-3xl font-mincho text-3xl leading-snug md:text-4xl">
           海外挑戦に、正しい情報と準備を
         </h2>
@@ -88,7 +87,6 @@ export function OriginValue() {
 
         <div className="gold-line my-16" />
 
-        <p className="kicker mb-4">What we provide</p>
         <h2 className="max-w-3xl font-mincho text-3xl leading-snug md:text-4xl">我々の特徴</h2>
         <p className="mt-4 max-w-2xl text-sm text-mute">
           「情報の透明性」と「挑戦の安心性」の2つを、次の3つの仕組みで実現します。
@@ -103,11 +101,8 @@ export function OriginValue() {
                 className="group panel relative overflow-hidden p-7 transition hover:border-gold"
               >
                 <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold to-transparent opacity-0 transition group-hover:opacity-100" />
-                <div className="flex items-center justify-between">
-                  <span className="text-gold">
-                    <Icon />
-                  </span>
-                  <p className="kicker">{item.n}</p>
+                <div className="text-gold">
+                  <Icon />
                 </div>
                 <h4 className="mt-8 font-mincho text-xl leading-snug md:text-2xl">{item.t}</h4>
                 <p className="mt-3 text-sm leading-relaxed text-mute">{item.d}</p>

@@ -71,18 +71,16 @@ export function PartnerDirectory({ kind, initialItems }: Props) {
       <div className="mb-10 space-y-8">
         {kind === "junior" ? (
           <fieldset>
-            <legend className="kicker mb-3">Period</legend>
+            <legend className="mb-3 font-mincho text-sm tracking-[0.08em] text-gold">期間</legend>
             <div className="flex flex-wrap gap-2">
               {PERIOD_FILTERS.map((item) => (
                 <button
                   key={item.id}
                   type="button"
                   onClick={() => setPeriod(item.id)}
-                  className={`border px-3 py-1.5 ${
-                    item.id === "all"
-                      ? "font-latin text-[0.65rem] uppercase tracking-[0.16em]"
-                      : "font-mincho text-[0.82rem] tracking-[0.08em]"
-                  } ${period === item.id ? "border-gold text-gold" : "border-gold/20 text-mute"}`}
+                  className={`border px-3 py-1.5 font-mincho text-[0.82rem] tracking-[0.08em] ${
+                    period === item.id ? "border-gold text-gold" : "border-gold/20 text-mute"
+                  }`}
                 >
                   {item.label}
                 </button>
@@ -94,7 +92,7 @@ export function PartnerDirectory({ kind, initialItems }: Props) {
         <div className="space-y-6">
           {globalCountries.length > 0 ? (
             <div>
-              <p className="kicker mb-3">Coverage</p>
+              <p className="mb-3 font-mincho text-sm tracking-[0.08em] text-gold">対象</p>
               <div className="flex flex-wrap gap-2">
                 {globalCountries.map((id) => (
                   <CountryChip
@@ -109,10 +107,7 @@ export function PartnerDirectory({ kind, initialItems }: Props) {
           ) : null}
           {countriesByContinent.map((group) => (
             <div key={group.id}>
-              <p className="kicker mb-3">
-                {group.label}
-                <span className="ml-3 font-mincho tracking-normal text-mute/80">{group.labelJa}</span>
-              </p>
+              <p className="mb-3 font-mincho text-sm tracking-[0.08em] text-gold">{group.labelJa}</p>
               <div className="flex flex-wrap gap-2">
                 {group.countries.map((id) => (
                   <CountryChip
@@ -128,17 +123,17 @@ export function PartnerDirectory({ kind, initialItems }: Props) {
           <button
             type="button"
             onClick={() => setCountry("all")}
-            className={`border px-3 py-1.5 font-latin text-[0.65rem] uppercase tracking-[0.16em] ${
+            className={`border px-3 py-1.5 font-mincho text-[0.82rem] tracking-[0.06em] ${
               country === "all" ? "border-gold text-gold" : "border-gold/20 text-mute"
             }`}
           >
-            All countries
+            すべての国
           </button>
         </div>
       </div>
 
       {list.length === 0 ? (
-        <p className="text-mute">この条件の掲載先はありません。All に戻すか、別の条件を選んでください。</p>
+        <p className="text-mute">この条件の掲載先はありません。「すべて」に戻すか、別の条件を選んでください。</p>
       ) : (
         <div className="grid gap-4 md:grid-cols-2">
           {list.map((item) => {

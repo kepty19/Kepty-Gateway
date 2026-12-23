@@ -57,7 +57,7 @@ function TierRow({
 
   return (
     <div>
-      <p className="kicker mb-4">{label}</p>
+      <p className="mb-4 font-mincho text-sm tracking-[0.08em] text-gold">{label}</p>
       {marquee ? (
         <div className="max-w-full overflow-hidden">
           <div className="partner-track flex w-max max-w-none items-center gap-4">
@@ -77,9 +77,9 @@ function TierRow({
 export function PartnerTiers() {
   return (
     <div className="mt-14 space-y-12">
-      <TierRow label="Platinum Partner" partners={PLATINUM_PARTNERS} tier="platinum" />
-      <TierRow label="Gold Partners" partners={GOLD_PARTNERS} tier="gold" />
-      <TierRow label="Silver Partners" partners={SILVER_PARTNERS} tier="silver" />
+      <TierRow label="プラチナパートナー" partners={PLATINUM_PARTNERS} tier="platinum" />
+      <TierRow label="ゴールドパートナー" partners={GOLD_PARTNERS} tier="gold" />
+      <TierRow label="シルバーパートナー" partners={SILVER_PARTNERS} tier="silver" />
     </div>
   );
 }

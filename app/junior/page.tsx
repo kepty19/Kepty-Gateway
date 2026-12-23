@@ -24,7 +24,6 @@ export default function JuniorPage() {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-ink via-ink/85 to-ink" />
         <div className="relative mx-auto min-w-0 max-w-page">
-          <p className="kicker mb-4">Youth & Academy</p>
           <h1 className="max-w-3xl font-mincho text-4xl leading-tight md:text-5xl">
             若いうちから、世界を体験する。
           </h1>
@@ -33,10 +32,10 @@ export default function JuniorPage() {
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/#program" className="btn-gold !font-mincho !normal-case !tracking-[0.08em]">
-              プログラムの中身を見る
+              プログラムの流れを見る
             </Link>
             <Link href="/#value" className="btn-ghost !font-mincho !normal-case !tracking-[0.08em]">
-              選手側の価値を見る
+              探求プログラムの中身を見る
             </Link>
           </div>
         </div>
@@ -44,22 +43,19 @@ export default function JuniorPage() {
 
       <section className="border-y border-gold/20 bg-navy/30 px-5 py-16 md:px-10">
         <div className="mx-auto grid min-w-0 max-w-page gap-4 md:grid-cols-3">
-          <article className="panel p-7">
-            <p className="kicker mb-3">Elementary & Junior High</p>
+          <article className="border-t border-gold/25 pt-6">
             <h2 className="font-mincho text-2xl">小・中学生</h2>
             <p className="mt-3 text-sm leading-relaxed text-mute">
               異文化でのプレーや生活を通じ、キャリア早期に原体験と視野の幅を築きます。
             </p>
           </article>
-          <article className="panel p-7">
-            <p className="kicker mb-3">High School</p>
+          <article className="border-t border-gold/25 pt-6">
             <h2 className="font-mincho text-2xl">高校生</h2>
             <p className="mt-3 text-sm leading-relaxed text-mute">
               問いを深め、総合型選抜で使える一次情報と活動報告書へつなげます。
             </p>
           </article>
-          <article className="panel p-7">
-            <p className="kicker mb-3">University</p>
+          <article className="border-t border-gold/25 pt-6">
             <h2 className="font-mincho text-2xl">大学生</h2>
             <p className="mt-3 text-sm leading-relaxed text-mute">
               海外クラブの経営現場で仮説を検証し、就職活動で語れる経験をつくります。
@@ -70,7 +66,6 @@ export default function JuniorPage() {
 
       <section className="px-5 py-16 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
-          <p className="kicker mb-4">Related listings</p>
           <h2 className="mb-4 font-mincho text-3xl md:text-4xl">関連する留学・イベント情報</h2>
           <p className="mb-10 max-w-2xl text-sm leading-relaxed text-mute">
             海外留学・イベントに関連する企業、クラブの情報を掲載しています。

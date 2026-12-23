@@ -24,7 +24,7 @@ const FIELDS: Field[] = [
   { name: "年齢", label: "年齢", kind: "text", inputMode: "numeric" },
   { name: "現所属（前所属）チーム", label: "現所属（前所属）チーム", kind: "text" },
   { name: "ポジション", label: "ポジション", kind: "text" },
-  { name: "email", label: "Email", kind: "email", autoComplete: "email" },
+  { name: "email", label: "メールアドレス", kind: "email", autoComplete: "email" },
   { name: "message", label: "内容", kind: "textarea", rows: 5 },
 ];
 
@@ -105,7 +105,6 @@ export function ConsultForm({ id = "consult", title, lede, context }: Props) {
     <section id={id} className="scroll-mt-28 border-t border-gold/20 px-5 py-20 md:px-10">
       <div className="mx-auto grid min-w-0 max-w-page gap-12 md:grid-cols-2">
         <div>
-          <p className="kicker mb-4">Private consultation</p>
           <h2 className="break-words font-mincho text-3xl leading-snug md:text-4xl">{title}</h2>
           <p className="mt-4 max-w-xl leading-relaxed text-mute">{lede}</p>
         </div>
@@ -118,10 +117,7 @@ export function ConsultForm({ id = "consult", title, lede, context }: Props) {
             <input type="text" name="_honey" className="hidden" tabIndex={-1} autoComplete="off" />
             {errorCount > 0 ? (
               <div role="alert" className="border border-gold/40 bg-gold/[0.07] px-4 py-3">
-                <p className="font-latin text-[0.62rem] uppercase tracking-[0.18em] text-gold">
-                  Check the form
-                </p>
-                <p className="mt-1 text-sm leading-relaxed text-ivory">
+                <p className="text-sm leading-relaxed text-ivory">
                   {Object.values(errors).every((message) => message === "ご記入ください")
                     ? "未記入の項目がございます。各欄をご確認ください。"
                     : "入力内容をご確認ください。"}
@@ -181,7 +177,7 @@ export function ConsultForm({ id = "consult", title, lede, context }: Props) {
               );
             })}
             <button className="btn-gold mt-1" type="submit" disabled={status === "sending"}>
-              {status === "sending" ? "Sending…" : "Send"}
+              {status === "sending" ? "送信中…" : "送信"}
             </button>
             {status === "error" ? (
               <p className="text-sm text-gold">送信に失敗しました。直接 {SITE.email} へどうぞ。</p>

@@ -39,10 +39,7 @@ export function LeagueExplorer() {
       <div className="space-y-8">
         {grouped.map((group) => (
           <div key={group.id}>
-            <p className="kicker mb-3">
-              {group.label}
-              <span className="ml-3 font-mincho tracking-normal text-mute/80">{group.labelJa}</span>
-            </p>
+            <p className="mb-3 font-mincho text-sm tracking-[0.08em] text-gold">{group.labelJa}</p>
             <div className="flex min-w-0 flex-wrap gap-2">
               {group.countries.map((item) => {
                 const active = item.id === id;
@@ -58,9 +55,7 @@ export function LeagueExplorer() {
                     }`}
                   >
                     <Flag code={item.flag} name={item.name} />
-                    <span className="font-latin text-[0.68rem] uppercase tracking-[0.16em]">
-                      {item.nameEn}
-                    </span>
+                    <span className="font-mincho text-[0.82rem] tracking-[0.06em]">{item.name}</span>
                   </button>
                 );
               })}
@@ -73,8 +68,7 @@ export function LeagueExplorer() {
         <div className="mb-8 flex items-center gap-5">
           <Flag code={country.flag} name={country.name} size="lg" />
           <div>
-            <p className="kicker">{country.nameEn}</p>
-            <h3 className="mt-1 font-mincho text-3xl">{country.name}</h3>
+            <h3 className="font-mincho text-3xl">{country.name}</h3>
           </div>
         </div>
 

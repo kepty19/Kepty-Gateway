@@ -38,7 +38,6 @@ export default function HomePage() {
 
       <section className="px-5 py-24 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
-          <p className="kicker mb-4">Choose your gate</p>
           <h2 className="font-mincho text-3xl md:text-4xl">関連情報</h2>
           <p className="mb-12 mt-4 max-w-2xl text-sm leading-relaxed text-mute md:text-base">
             プロ・大人世代と、ユース・アカデミー世代。海外挑戦に関する情報ページです。
@@ -78,7 +77,6 @@ export default function HomePage() {
 
       <section className="px-5 py-24 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
-          <p className="kicker mb-4">Partners</p>
           <h2 className="font-mincho text-3xl leading-snug md:text-4xl">パートナーシップ企業様</h2>
           <p className="mt-4 max-w-2xl text-sm text-mute md:text-base">
             サッカーを通して挑戦する若者達と、共に歩むパートナーシップ企業様です。
