@@ -1,5 +1,4 @@
 import { ConsultForm } from "@/components/ConsultForm";
-import { PartnerTiers } from "@/components/PartnerTiers";
 import { ProgramStory } from "@/components/ProgramStory";
 import { Faq } from "@/components/Faq";
 import { PROGRAM } from "@/data/program";
@@ -34,16 +33,6 @@ export default function HomePage() {
       </section>
 
       <ProgramStory />
-
-      <section className="px-5 py-24 md:px-10">
-        <div className="mx-auto min-w-0 max-w-page">
-          <h2 className="font-mincho text-3xl leading-snug md:text-4xl">パートナーシップ企業様</h2>
-          <p className="mt-4 max-w-2xl text-sm text-mute md:text-base">
-            サッカーを通して挑戦する若者達と、共に歩むパートナーシップ企業様です。
-          </p>
-          <PartnerTiers />
-        </div>
-      </section>
 
       <ConsultForm
         title="質問・相談"

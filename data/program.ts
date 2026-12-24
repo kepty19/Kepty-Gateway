@@ -33,7 +33,7 @@ export const BUSINESS = {
 
 export const PLAYER_VALUES = {
   title: "探求プログラム",
-  lede: "人生を左右する進路とキャリアの出口から逆算します。他では得にくい一次情報と経験を、次の選考で使える武器へ昇華します。",
+  lede: "人生に影響を与える唯一無二の経験を。",
   ages: [
     {
       title: "小・中学生",

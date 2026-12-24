@@ -3,7 +3,9 @@ import { ConsultForm } from "@/components/ConsultForm";
 import { LeagueExplorer } from "@/components/LeagueExplorer";
 import { ListingDisclaimer } from "@/components/ListingDisclaimer";
 import { PartnerDirectory } from "@/components/PartnerDirectory";
+import { ProgramFlow } from "@/components/ProgramFlow";
 import { ProgramValues } from "@/components/ProgramValues";
+import { ThemeExamples } from "@/components/ThemeExamples";
 import { JUNIOR_LISTINGS } from "@/data/listings-data";
 import { PRO_LISTINGS } from "@/data/listings-data";
 import { PROGRAM } from "@/data/program";
@@ -32,6 +34,10 @@ export default function JuniorPage() {
       </section>
 
       <ProgramValues />
+
+      <ProgramFlow />
+
+      <ThemeExamples />
 
       <section className="px-5 py-20 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
