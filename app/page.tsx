@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ConsultForm } from "@/components/ConsultForm";
 import { PartnerTiers } from "@/components/PartnerTiers";
 import { ProgramStory } from "@/components/ProgramStory";
@@ -35,45 +34,6 @@ export default function HomePage() {
       </section>
 
       <ProgramStory />
-
-      <section className="px-5 py-24 md:px-10">
-        <div className="mx-auto min-w-0 max-w-page">
-          <h2 className="font-mincho text-3xl md:text-4xl">関連情報</h2>
-          <p className="mb-12 mt-4 max-w-2xl text-sm leading-relaxed text-mute md:text-base">
-            プロ・大人世代と、ユース・アカデミー世代。海外挑戦に関する情報ページです。
-          </p>
-          <div className="grid gap-4 md:grid-cols-2">
-            <Link
-              href="/pro/"
-              className="group panel relative min-h-[280px] overflow-hidden p-8 transition hover:border-gold"
-            >
-              <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold to-transparent opacity-0 transition group-hover:opacity-100" />
-              <h3 className="font-mincho text-3xl leading-snug md:text-[2.1rem]">プロ・大人世代</h3>
-              <p className="mt-4 text-sm leading-relaxed text-mute">
-                プロ契約からアマチュア契約まで。海外に挑む選手に有益となる情報がここに。
-              </p>
-              <p className="mt-8 font-mincho text-[0.85rem] tracking-[0.08em] text-gold">
-                プロ・大人世代のページへ →
-              </p>
-            </Link>
-            <Link
-              href="/junior/"
-              className="group panel relative min-h-[280px] overflow-hidden p-8 transition hover:border-gold"
-            >
-              <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold to-transparent opacity-0 transition group-hover:opacity-100" />
-              <h3 className="font-mincho text-3xl leading-snug md:text-[2.1rem]">
-                ユース・アカデミー世代
-              </h3>
-              <p className="mt-4 text-sm leading-relaxed text-mute">
-                グローバル キャリア探求プログラムに加え、短期イベントから長期留学までの関連情報を掲載しています。
-              </p>
-              <p className="mt-8 font-mincho text-[0.85rem] tracking-[0.08em] text-gold">
-                ユース・アカデミー世代のページへ →
-              </p>
-            </Link>
-          </div>
-        </div>
-      </section>
 
       <section className="px-5 py-24 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">

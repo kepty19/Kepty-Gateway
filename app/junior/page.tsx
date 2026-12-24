@@ -1,16 +1,18 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { ConsultForm } from "@/components/ConsultForm";
+import { LeagueExplorer } from "@/components/LeagueExplorer";
 import { ListingDisclaimer } from "@/components/ListingDisclaimer";
 import { PartnerDirectory } from "@/components/PartnerDirectory";
+import { ProgramValues } from "@/components/ProgramValues";
 import { JUNIOR_LISTINGS } from "@/data/listings-data";
+import { PRO_LISTINGS } from "@/data/listings-data";
 import { PROGRAM } from "@/data/program";
 import { withBasePath } from "@/lib/paths";
 
 export const metadata: Metadata = {
-  title: "ユース・アカデミー世代",
+  title: "高・大学生向け",
   description:
-    "グローバル キャリア探求プログラムと、海外留学・イベントに関連する企業、クラブの情報。",
+    "高校生・大学生向けのグローバル キャリア探求プログラムと、海外挑戦に関連する企業、クラブ、代理人の情報。",
 };
 
 export default function JuniorPage() {
@@ -24,53 +26,38 @@ export default function JuniorPage() {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-ink via-ink/85 to-ink" />
         <div className="relative mx-auto min-w-0 max-w-page">
-          <h1 className="max-w-3xl font-mincho text-4xl leading-tight md:text-5xl">
-            若いうちから、世界を体験する。
-          </h1>
-          <p className="mt-6 max-w-2xl leading-relaxed text-mute">
-            {PROGRAM.summary}
+          <h1 className="max-w-3xl font-mincho text-4xl leading-tight md:text-5xl">高・大学生向け</h1>
+          <p className="mt-6 max-w-2xl leading-relaxed text-mute">{PROGRAM.summary}</p>
+        </div>
+      </section>
+
+      <ProgramValues />
+
+      <section className="px-5 py-20 md:px-10">
+        <div className="mx-auto min-w-0 max-w-page">
+          <h2 className="mb-4 font-mincho text-3xl md:text-4xl">国別のリーグ・移籍情報</h2>
+          <p className="mb-10 max-w-2xl text-sm leading-relaxed text-mute">
+            海外移籍に関連するリーグ時期、移籍期間、外国人枠、ビザなどの情報を国別に掲載しています。
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/#program" className="btn-gold !font-mincho !normal-case !tracking-[0.08em]">
-              プログラムの流れを見る
-            </Link>
-            <Link href="/#value" className="btn-ghost !font-mincho !normal-case !tracking-[0.08em]">
-              探求プログラムの中身を見る
-            </Link>
-          </div>
+          <LeagueExplorer />
         </div>
       </section>
 
-      <section className="border-y border-gold/20 bg-navy/30 px-5 py-16 md:px-10">
-        <div className="mx-auto grid min-w-0 max-w-page gap-4 md:grid-cols-3">
-          <article className="border-t border-gold/25 pt-6">
-            <h2 className="font-mincho text-2xl">小・中学生</h2>
-            <p className="mt-3 text-sm leading-relaxed text-mute">
-              異文化でのプレーや生活を通じ、キャリア早期に原体験と視野の幅を築きます。
-            </p>
-          </article>
-          <article className="border-t border-gold/25 pt-6">
-            <h2 className="font-mincho text-2xl">高校生</h2>
-            <p className="mt-3 text-sm leading-relaxed text-mute">
-              問いを深め、総合型選抜で使える一次情報と活動報告書へつなげます。
-            </p>
-          </article>
-          <article className="border-t border-gold/25 pt-6">
-            <h2 className="font-mincho text-2xl">大学生</h2>
-            <p className="mt-3 text-sm leading-relaxed text-mute">
-              海外クラブの経営現場で仮説を検証し、就職活動で語れる経験をつくります。
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section className="px-5 py-16 md:px-10">
+      <section className="border-t border-gold/20 px-5 py-16 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
           <h2 className="mb-4 font-mincho text-3xl md:text-4xl">関連する留学・イベント情報</h2>
           <p className="mb-10 max-w-2xl text-sm leading-relaxed text-mute">
             海外留学・イベントに関連する企業、クラブの情報を掲載しています。
           </p>
           <PartnerDirectory kind="junior" initialItems={JUNIOR_LISTINGS} />
+          <ListingDisclaimer />
+        </div>
+      </section>
+
+      <section className="border-t border-gold/20 px-5 py-16 md:px-10">
+        <div className="mx-auto min-w-0 max-w-page">
+          <h2 className="mb-10 font-mincho text-3xl md:text-4xl">企業・クラブ・代理人</h2>
+          <PartnerDirectory kind="pro" initialItems={PRO_LISTINGS} />
           <ListingDisclaimer />
         </div>
       </section>

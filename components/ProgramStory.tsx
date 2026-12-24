@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   BUSINESS,
   DESTINATIONS,
@@ -28,7 +29,7 @@ export function ProgramStory() {
             {BUSINESS.items.map((item) => (
               <article
                 key={item.title}
-                className="grid gap-3 py-8 md:grid-cols-[9.5rem_1fr] md:items-start md:gap-12"
+                className="grid gap-3 py-8 md:grid-cols-[11rem_1fr] md:items-start md:gap-12"
               >
                 <h3 className="font-mincho text-xl leading-snug text-gold md:text-2xl">{item.title}</h3>
                 <p className="max-w-3xl text-sm leading-[1.95] text-mute md:text-base">{item.body}</p>
@@ -42,48 +43,33 @@ export function ProgramStory() {
         <div className="mx-auto min-w-0 max-w-page">
           <h2 className="max-w-3xl font-mincho text-3xl leading-snug md:text-4xl">{PLAYER_VALUES.title}</h2>
           <p className="mt-4 max-w-3xl text-sm leading-relaxed text-mute md:text-base">{PLAYER_VALUES.lede}</p>
-
-          <div className="mt-12 grid gap-10 md:grid-cols-3 md:gap-8">
-            {PLAYER_VALUES.ages.map((age) => (
-              <article key={age.title}>
-                <h3 className="border-b border-gold/25 pb-3 font-mincho text-2xl">{age.title}</h3>
-                <ul className="mt-5 space-y-3 text-sm leading-relaxed text-mute">
-                  {age.points.map((point) => (
-                    <li key={point} className="flex gap-3">
-                      <span className="mt-[0.7em] h-px w-3 shrink-0 bg-gold/70" aria-hidden />
-                      <span>{point}</span>
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-
-          <div className="mt-16 grid gap-12 lg:grid-cols-2 lg:gap-16">
-            {PLAYER_VALUES.outcomes.map((outcome) => (
-              <article key={outcome.audience}>
-                <p className="font-mincho text-sm tracking-[0.08em] text-gold">{outcome.audience}</p>
-                <h3 className="mt-3 font-mincho text-2xl">{outcome.exitTitle}</h3>
-                <ul className="mt-4 space-y-2 text-sm leading-relaxed text-mute">
-                  {outcome.exits.map((item) => (
-                    <li key={item} className="flex gap-3">
-                      <span className="mt-[0.7em] h-px w-3 shrink-0 bg-gold/70" aria-hidden />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-                <h4 className="mt-8 font-mincho text-xl">{outcome.needTitle}</h4>
-                <ul className="mt-4 space-y-2 text-sm leading-relaxed text-mute">
-                  {outcome.needs.map((item) => (
-                    <li key={item} className="flex gap-3">
-                      <span className="mt-[0.7em] h-px w-3 shrink-0 bg-gold/70" aria-hidden />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-                <p className="mt-6 text-sm leading-relaxed text-ivory">{outcome.theme}</p>
-              </article>
-            ))}
+          <div className="mt-12 grid gap-4 md:grid-cols-2">
+            <Link
+              href="/pro/"
+              className="group panel relative min-h-[280px] overflow-hidden p-8 transition hover:border-gold"
+            >
+              <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold to-transparent opacity-0 transition group-hover:opacity-100" />
+              <h3 className="font-mincho text-3xl leading-snug md:text-[2.1rem]">小・中学生向け</h3>
+              <p className="mt-4 text-sm leading-relaxed text-mute">
+                異文化でのプレーや生活を通じ、キャリアの早い段階で原体験と視野の幅を築きます。
+              </p>
+              <p className="mt-8 font-mincho text-[0.85rem] tracking-[0.08em] text-gold">
+                小・中学生向けのページへ →
+              </p>
+            </Link>
+            <Link
+              href="/junior/"
+              className="group panel relative min-h-[280px] overflow-hidden p-8 transition hover:border-gold"
+            >
+              <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold to-transparent opacity-0 transition group-hover:opacity-100" />
+              <h3 className="font-mincho text-3xl leading-snug md:text-[2.1rem]">高・大学生向け</h3>
+              <p className="mt-4 text-sm leading-relaxed text-mute">
+                キャリア探究、総合型選抜、就職活動につながる現場体験と、海外挑戦に関する情報を掲載しています。
+              </p>
+              <p className="mt-8 font-mincho text-[0.85rem] tracking-[0.08em] text-gold">
+                高・大学生向けのページへ →
+              </p>
+            </Link>
           </div>
         </div>
       </section>
