@@ -5,7 +5,7 @@ import { useState } from "react";
 
 const LINKS = [
   { href: "/", label: "ホーム" },
-  { href: "/junior/#program", label: "プログラム" },
+  { href: "/#paths", label: "プログラム" },
   { href: "/pro/", label: "小・中学生" },
   { href: "/junior/", label: "高・大学生" },
   { href: "/company/", label: "会社情報" },
@@ -15,7 +15,7 @@ export function Nav() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-gold/20 bg-ink/80 backdrop-blur-md">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#07090d]/82 backdrop-blur-md">
       <div className="mx-auto flex max-w-page items-center justify-between gap-4 px-5 py-4 md:px-10">
         <Link href="/" className="min-w-0 shrink font-latin text-[0.68rem] uppercase tracking-[0.18em] text-gold sm:tracking-brand">
           Kepty
@@ -50,7 +50,7 @@ export function Nav() {
         </button>
       </div>
       {open ? (
-        <div className="border-t border-gold/20 bg-ink px-5 py-6 lg:hidden">
+        <div className="border-t border-gold/15 bg-ink px-5 py-6 lg:hidden">
           <div className="flex flex-col gap-4">
             {LINKS.map((link) => (
               <Link

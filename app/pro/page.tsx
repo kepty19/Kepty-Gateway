@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { ConsultForm } from "@/components/ConsultForm";
+import { PageTrail } from "@/components/PageTrail";
+import { PathSwitch } from "@/components/PathSwitch";
 import { BUSINESS, PLAYER_VALUES, PROGRAM } from "@/data/program";
 import { withBasePath } from "@/lib/paths";
 
@@ -15,33 +17,51 @@ export default function ProPage() {
 
   return (
     <main className="pt-24">
-      <section className="relative overflow-hidden px-5 py-20 md:px-10">
+      <section className="relative overflow-hidden px-5 py-16 md:px-10 md:py-20">
         <img
           src={withBasePath("/assets/coach-play-03.jpg")}
           alt=""
-          className="absolute inset-0 h-full w-full object-cover opacity-20 grayscale"
+          className="absolute inset-0 h-full w-full object-cover opacity-25 grayscale"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-ink via-ink/85 to-ink" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#1a1810] via-pitch/90 to-ink" />
         <div className="relative mx-auto min-w-0 max-w-page">
-          <h1 className="max-w-3xl font-mincho text-4xl leading-tight md:text-5xl">小・中学生向け</h1>
+          <PageTrail
+            items={[
+              { href: "/", label: "ホーム" },
+              { href: "/#paths", label: "探求プログラム" },
+              { label: "小・中学生向け" },
+            ]}
+          />
+          <p className="font-mincho text-[0.78rem] tracking-[0.16em] text-sand">小・中学生向け</p>
+          <h1 className="mt-4 max-w-3xl font-mincho text-4xl leading-tight md:text-5xl">原体験と視野を広げる</h1>
           <p className="mt-6 max-w-2xl leading-relaxed text-mute">{PROGRAM.summary}</p>
         </div>
       </section>
 
-      <section className="border-y border-gold/20 bg-navy/30 px-5 py-20 md:px-10">
+      <section className="surface-youth px-5 py-20 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
-          <h2 className="font-mincho text-3xl leading-snug md:text-4xl">{overview.title}</h2>
+          <p className="font-mincho text-[0.78rem] tracking-[0.16em] text-sand">01　概要</p>
+          <h2 className="mt-4 font-mincho text-3xl leading-snug md:text-4xl">{overview.title}</h2>
           <p className="mt-6 max-w-3xl text-sm leading-[1.95] text-mute md:text-base">{overview.body}</p>
-          <ul className="mt-10 max-w-3xl space-y-3 text-sm leading-relaxed text-mute md:text-base">
-            {values.points.map((point) => (
-              <li key={point} className="flex gap-3">
-                <span className="mt-[0.7em] h-px w-3 shrink-0 bg-gold/70" aria-hidden />
-                <span>{point}</span>
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
+
+      <section className="bg-[#10140f] px-5 py-20 md:px-10">
+        <div className="mx-auto min-w-0 max-w-page">
+          <p className="font-mincho text-[0.78rem] tracking-[0.16em] text-sand">02　この年代で得られること</p>
+          <h2 className="mt-4 font-mincho text-3xl leading-snug md:text-4xl">{values.title}</h2>
+          <div className="mt-10 grid gap-4 md:grid-cols-2">
+            {values.points.map((point, index) => (
+              <article key={point} className="border border-sand/20 bg-[#16140e]/80 p-6">
+                <p className="font-mincho text-[0.78rem] tracking-[0.14em] text-sand">0{index + 1}</p>
+                <p className="mt-3 text-sm leading-relaxed text-ivory md:text-base">{point}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <PathSwitch current="pro" />
 
       <ConsultForm
         title="質問・相談"

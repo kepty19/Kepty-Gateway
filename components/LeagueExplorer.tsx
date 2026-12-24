@@ -36,10 +36,10 @@ export function LeagueExplorer() {
 
   return (
     <div>
-      <div className="space-y-8">
+      <div className="space-y-8 border border-mist/15 bg-[#0a1826]/70 p-5 md:p-7">
         {grouped.map((group) => (
           <div key={group.id}>
-            <p className="mb-3 font-mincho text-sm tracking-[0.08em] text-gold">{group.labelJa}</p>
+            <p className="mb-3 font-mincho text-sm tracking-[0.08em] text-mist">{group.labelJa}</p>
             <div className="flex min-w-0 flex-wrap gap-2">
               {group.countries.map((item) => {
                 const active = item.id === id;
@@ -50,8 +50,8 @@ export function LeagueExplorer() {
                     onClick={() => selectCountry(item.id)}
                     className={`flex items-center gap-2.5 border px-3 py-2 transition ${
                       active
-                        ? "border-gold bg-gold/10 text-gold"
-                        : "border-gold/20 text-mute hover:border-gold/60"
+                        ? "border-mist bg-mist/15 text-ivory"
+                        : "border-white/10 text-mute hover:border-mist/50"
                     }`}
                   >
                     <Flag code={item.flag} name={item.name} />
@@ -64,7 +64,7 @@ export function LeagueExplorer() {
         ))}
       </div>
 
-      <article className="mt-12 min-w-0">
+      <article className="mt-8 min-w-0 border border-white/10 bg-ink/35 p-6 md:p-8">
         <div className="mb-8 flex items-center gap-5">
           <Flag code={country.flag} name={country.name} size="lg" />
           <div>
@@ -72,7 +72,7 @@ export function LeagueExplorer() {
           </div>
         </div>
 
-        <p className="mb-3 font-mincho text-[0.8rem] tracking-[0.12em] text-gold">カテゴリー</p>
+        <p className="mb-3 font-mincho text-[0.8rem] tracking-[0.12em] text-mist">カテゴリー</p>
         <div className="flex min-w-0 flex-wrap gap-2">
           {GENDERS.map((item) => {
             const active = item.id === gender;
@@ -83,8 +83,8 @@ export function LeagueExplorer() {
                 onClick={() => selectGender(item.id)}
                 className={`border px-3 py-2 font-mincho text-[0.82rem] tracking-[0.04em] transition ${
                   active
-                    ? "border-gold bg-gold/10 text-gold"
-                    : "border-gold/20 text-mute hover:border-gold/60"
+                    ? "border-mist bg-mist/15 text-ivory"
+                    : "border-white/10 text-mute hover:border-mist/50"
                 }`}
               >
                 {item.label}
@@ -102,8 +102,8 @@ export function LeagueExplorer() {
                 onClick={() => setCategoryId(item.id)}
                 className={`border px-3 py-2 font-mincho text-[0.82rem] tracking-[0.04em] transition ${
                   active
-                    ? "border-gold bg-gold/10 text-gold"
-                    : "border-gold/20 text-mute hover:border-gold/60"
+                    ? "border-mist bg-mist/15 text-ivory"
+                    : "border-white/10 text-mute hover:border-mist/50"
                 }`}
               >
                 {item.name}
@@ -113,31 +113,31 @@ export function LeagueExplorer() {
         </div>
 
         <div className="mt-10 grid gap-4 md:grid-cols-2">
-          <div className="panel p-5">
-            <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-gold">リーグの時期</p>
+          <div className="border border-mist/15 bg-[#0a1826]/80 p-5">
+            <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-mist">リーグの時期</p>
             <p>{category.leaguePeriod}</p>
           </div>
-          <div className="panel p-5">
-            <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-gold">移籍期間</p>
+          <div className="border border-mist/15 bg-[#0a1826]/80 p-5">
+            <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-mist">移籍期間</p>
             <p className="text-sm">夏 {category.summerWindow}</p>
             <p className="mt-1 text-sm">冬 {category.winterWindow}</p>
           </div>
-          <div className="panel p-5">
-            <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-gold">外国人枠</p>
+          <div className="border border-mist/15 bg-[#0a1826]/80 p-5">
+            <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-mist">外国人枠</p>
             <p>{category.foreignCap}</p>
             {category.asianQuota ? (
-              <p className="mt-3 border-t border-gold/20 pt-3 text-sm text-gold">{category.asianQuota}</p>
+              <p className="mt-3 border-t border-mist/20 pt-3 text-sm text-mist">{category.asianQuota}</p>
             ) : (
               <p className="mt-3 text-sm text-mute/70">アジア専用枠なし</p>
             )}
           </div>
-          <div className="panel p-5">
-            <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-gold">ビザ</p>
+          <div className="border border-mist/15 bg-[#0a1826]/80 p-5">
+            <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-mist">ビザ</p>
             <p className="text-sm leading-relaxed text-mute">{category.visa}</p>
           </div>
         </div>
 
-        <div className="panel mt-4 flex flex-col gap-3 p-6 md:flex-row md:items-end md:justify-between">
+        <div className="mt-4 flex flex-col gap-3 border border-gold/20 bg-gold/5 p-6 md:flex-row md:items-end md:justify-between">
           <div>
             <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-gold">プレーしている日本人</p>
             <p className="font-mincho text-4xl text-gold">{category.japanesePlayers}</p>

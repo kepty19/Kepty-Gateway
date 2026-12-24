@@ -102,10 +102,11 @@ export function ConsultForm({ id = "consult", title, lede, context }: Props) {
   const errorCount = Object.keys(errors).length;
 
   return (
-    <section id={id} className="scroll-mt-28 border-t border-gold/20 px-5 py-20 md:px-10">
+    <section id={id} className="surface-consult scroll-mt-28 px-5 py-20 md:px-10">
       <div className="mx-auto grid min-w-0 max-w-page gap-12 md:grid-cols-2">
         <div>
-          <h2 className="break-words font-mincho text-3xl leading-snug md:text-4xl">{title}</h2>
+          <p className="section-label">相談</p>
+          <h2 className="mt-4 break-words font-mincho text-3xl leading-snug md:text-4xl">{title}</h2>
           <p className="mt-4 max-w-xl leading-relaxed text-mute">{lede}</p>
         </div>
         {status === "done" ? (
@@ -113,7 +114,7 @@ export function ConsultForm({ id = "consult", title, lede, context }: Props) {
             送信が完了致しました。確認次第、弊社スタッフより連絡差し上げます。
           </p>
         ) : (
-          <form className="grid gap-4" noValidate onSubmit={onSubmit}>
+          <form className="grid gap-4 border border-white/10 bg-ink/40 p-6 md:p-8" noValidate onSubmit={onSubmit}>
             <input type="text" name="_honey" className="hidden" tabIndex={-1} autoComplete="off" />
             {errorCount > 0 ? (
               <div role="alert" className="border border-gold/40 bg-gold/[0.07] px-4 py-3">

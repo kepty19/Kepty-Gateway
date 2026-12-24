@@ -3,20 +3,24 @@
 @tailwind utilities;
 
 :root {
-  --ink: #0b0c10;
+  --ink: #07090d;
   --gold: #c5a059;
+  --ivory: #f3eee4;
+  --sand: #d8c39a;
+  --mist: #8eadc0;
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 5.5rem;
-  overflow-x: hidden;
+  scroll-padding-top: 6.5rem;
 }
 
 body {
-  background: var(--ink);
-  color: #f4f4f4;
-  overflow-x: hidden;
+  background:
+    radial-gradient(1200px 560px at 0% -10%, rgba(216, 195, 154, 0.08), transparent 50%),
+    radial-gradient(980px 520px at 100% 8%, rgba(18, 58, 86, 0.42), transparent 46%),
+    linear-gradient(180deg, #07090d 0%, #0a1218 38%, #081018 72%, #07090d 100%);
+  color: var(--ivory);
   max-width: 100%;
 }
 
@@ -42,7 +46,7 @@ select {
   position: fixed;
   inset: 0;
   z-index: 40;
-  opacity: 0.07;
+  opacity: 0.055;
   mix-blend-mode: overlay;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
 }
@@ -50,6 +54,72 @@ select {
 .gold-line {
   height: 1px;
   background: linear-gradient(90deg, transparent, rgba(197, 160, 89, 0.55), transparent);
+}
+
+.pitch-grid {
+  background-image:
+    linear-gradient(rgba(197, 160, 89, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(197, 160, 89, 0.055) 1px, transparent 1px);
+  background-size: 52px 52px;
+}
+
+.surface-purpose {
+  background:
+    radial-gradient(700px 280px at 12% 0%, rgba(197, 160, 89, 0.08), transparent 55%),
+    linear-gradient(180deg, #090d12 0%, #0b1016 100%);
+}
+
+.surface-overview {
+  background:
+    radial-gradient(640px 260px at 90% 10%, rgba(216, 195, 154, 0.08), transparent 50%),
+    linear-gradient(180deg, #10160f 0%, #0c1410 100%);
+}
+
+.surface-paths {
+  background:
+    linear-gradient(180deg, #090c11 0%, #0a1016 100%);
+}
+
+.surface-destinations {
+  background:
+    radial-gradient(720px 280px at 80% 0%, rgba(142, 173, 192, 0.1), transparent 52%),
+    linear-gradient(180deg, #081422 0%, #07101a 100%);
+}
+
+.surface-consult {
+  background:
+    radial-gradient(640px 240px at 0% 100%, rgba(197, 160, 89, 0.1), transparent 50%),
+    linear-gradient(180deg, #10161d 0%, #0c1218 100%);
+}
+
+.surface-faq {
+  background: linear-gradient(180deg, #0a0e13 0%, #080b10 100%);
+}
+
+.surface-youth {
+  background:
+    radial-gradient(700px 280px at 8% 0%, rgba(216, 195, 154, 0.12), transparent 52%),
+    linear-gradient(180deg, #16140e 0%, #0c1410 100%);
+}
+
+.surface-senior {
+  background:
+    radial-gradient(700px 280px at 92% 0%, rgba(142, 173, 192, 0.12), transparent 52%),
+    linear-gradient(180deg, #0b1a2b 0%, #081422 100%);
+}
+
+.surface-flow {
+  background: linear-gradient(180deg, #0c1118 0%, #0a1016 100%);
+}
+
+.surface-themes {
+  background:
+    radial-gradient(640px 240px at 10% 100%, rgba(216, 195, 154, 0.07), transparent 50%),
+    linear-gradient(180deg, #0d1410 0%, #0b120f 100%);
+}
+
+.surface-listings {
+  background: linear-gradient(180deg, #10151c 0%, #0c1117 100%);
 }
 
 @layer components {
@@ -62,8 +132,23 @@ select {
   .btn-ghost {
     @apply inline-flex items-center justify-center border border-gold/40 px-6 py-3 font-latin text-[0.72rem] uppercase tracking-[0.22em] text-ivory transition hover:border-gold hover:text-gold-bright;
   }
+  .btn-sand {
+    @apply inline-flex items-center justify-center border border-sand/50 px-6 py-3 font-mincho text-[0.88rem] tracking-[0.08em] text-sand transition hover:border-sand hover:bg-sand/10;
+  }
+  .btn-mist {
+    @apply inline-flex items-center justify-center border border-mist/45 bg-mist/10 px-6 py-3 font-mincho text-[0.88rem] tracking-[0.08em] text-ivory transition hover:border-mist hover:bg-mist/20;
+  }
   .panel {
-    @apply border border-gold/25 bg-ink/60;
+    @apply border border-white/10 bg-charcoal/75 shadow-lift;
+  }
+  .section-label {
+    @apply font-mincho text-[0.78rem] tracking-[0.16em] text-gold;
+  }
+  .chip {
+    @apply border border-white/10 bg-ink/40 px-3 py-2 font-mincho text-[0.82rem] tracking-[0.06em] text-mute transition hover:border-gold/50 hover:text-ivory;
+  }
+  .chip-active {
+    @apply border-gold bg-gold/15 text-gold;
   }
 }
 

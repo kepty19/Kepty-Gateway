@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { PageTrail } from "@/components/PageTrail";
 import { FOUNDER } from "@/data/founder";
 import { SITE } from "@/lib/site";
 
@@ -41,12 +42,14 @@ function InstagramIcon({ className }: { className?: string }) {
 export default function CompanyPage() {
   return (
     <main className="pt-24">
-      <section className="px-5 py-16 md:px-10 md:py-20">
+      <section className="surface-purpose px-5 py-16 md:px-10 md:py-20">
         <div className="mx-auto max-w-page">
-          <h1 className="font-mincho text-4xl leading-tight md:text-5xl">会社情報</h1>
+          <PageTrail items={[{ href: "/", label: "ホーム" }, { label: "会社情報" }]} />
+          <p className="section-label">会社</p>
+          <h1 className="mt-4 font-mincho text-4xl leading-tight md:text-5xl">会社情報</h1>
           <h2 className="mt-14 font-mincho text-2xl md:text-3xl">概要</h2>
 
-          <dl className="mt-4 max-w-3xl border-b border-gold/20">
+          <dl className="mt-4 max-w-3xl border border-white/10 bg-charcoal/50 px-6 md:px-8">
             <Fact label="商号">
               <p>{SITE.company}</p>
             </Fact>

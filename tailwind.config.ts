@@ -9,13 +9,16 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink: "#0B0C10",
-        charcoal: "#1F2833",
+        ink: "#07090D",
+        charcoal: "#141A22",
         gold: "#C5A059",
-        "gold-bright": "#D4AF37",
-        ivory: "#F4F4F4",
-        mute: "#C5C6C7",
-        navy: "#0A1628",
+        "gold-bright": "#E0C27A",
+        ivory: "#F3EEE4",
+        mute: "#B7B3A8",
+        navy: "#081422",
+        pitch: "#0C1410",
+        sand: "#D8C39A",
+        mist: "#8EADC0",
       },
       fontFamily: {
         display: ['"Cormorant Garamond"', "Times New Roman", "serif"],
@@ -28,6 +31,9 @@ const config: Config = {
       },
       maxWidth: {
         page: "1180px",
+      },
+      boxShadow: {
+        lift: "0 24px 60px rgba(0,0,0,0.35)",
       },
     },
   },

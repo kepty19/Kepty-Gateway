@@ -68,7 +68,7 @@ export function PartnerDirectory({ kind, initialItems }: Props) {
 
   return (
     <div>
-      <div className="mb-10 space-y-8">
+      <div className="mb-10 space-y-8 border border-white/10 bg-ink/35 p-5 md:p-7">
         {kind === "junior" ? (
           <fieldset>
             <legend className="mb-3 font-mincho text-sm tracking-[0.08em] text-gold">期間</legend>
@@ -79,7 +79,7 @@ export function PartnerDirectory({ kind, initialItems }: Props) {
                   type="button"
                   onClick={() => setPeriod(item.id)}
                   className={`border px-3 py-1.5 font-mincho text-[0.82rem] tracking-[0.08em] ${
-                    period === item.id ? "border-gold text-gold" : "border-gold/20 text-mute"
+                    period === item.id ? "border-gold bg-gold/10 text-gold" : "border-white/10 text-mute"
                   }`}
                 >
                   {item.label}
@@ -124,7 +124,7 @@ export function PartnerDirectory({ kind, initialItems }: Props) {
             type="button"
             onClick={() => setCountry("all")}
             className={`border px-3 py-1.5 font-mincho text-[0.82rem] tracking-[0.06em] ${
-              country === "all" ? "border-gold text-gold" : "border-gold/20 text-mute"
+              country === "all" ? "border-gold bg-gold/10 text-gold" : "border-white/10 text-mute"
             }`}
           >
             すべての国
@@ -139,7 +139,7 @@ export function PartnerDirectory({ kind, initialItems }: Props) {
           {list.map((item) => {
             const meta = countryMeta(item.country);
             return (
-              <article key={`${item.name}-${item.country}`} className="panel p-6">
+              <article key={`${item.name}-${item.country}`} className="border border-white/10 bg-charcoal/70 p-6 shadow-lift">
                 <div className="flex items-center gap-2.5">
                   {meta.flag ? <Flag code={meta.flag} name={meta.label} /> : null}
                   <p className="font-mincho text-[0.78rem] tracking-[0.06em] text-mute">{meta.label}</p>
@@ -173,7 +173,7 @@ function CountryChip({
       type="button"
       onClick={onSelect}
       className={`flex items-center gap-2 border px-3 py-2 ${
-        active ? "border-gold bg-gold/10 text-gold" : "border-gold/20 text-mute"
+        active ? "border-gold bg-gold/10 text-gold" : "border-white/10 text-mute"
       }`}
     >
       {meta.flag ? <Flag code={meta.flag} name={meta.label} /> : null}

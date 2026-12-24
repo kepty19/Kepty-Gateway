@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ConsultForm } from "@/components/ConsultForm";
 import { ProgramStory } from "@/components/ProgramStory";
 import { Faq } from "@/components/Faq";
@@ -11,10 +12,11 @@ export default function HomePage() {
         <img
           src={withBasePath("/assets/coach-play-03.jpg")}
           alt=""
-          className="absolute inset-0 h-full w-full object-cover object-[center_62%] opacity-40 grayscale"
+          className="absolute inset-0 h-full w-full object-cover object-[center_62%] opacity-50 grayscale"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-ink via-ink/70 to-ink" />
-        <div className="relative mx-auto flex min-h-screen max-w-page flex-col justify-end px-5 pb-24 pt-32 md:px-10">
+        <div className="absolute inset-0 bg-gradient-to-b from-ink/35 via-[#081018]/70 to-ink" />
+        <div className="pitch-grid absolute inset-0 opacity-35" />
+        <div className="relative mx-auto flex min-h-screen max-w-page flex-col justify-end px-5 pb-16 pt-32 md:px-10 md:pb-20">
           <p className="mb-7 max-w-full font-latin text-[0.78rem] font-medium uppercase tracking-[0.16em] text-gold sm:text-lg sm:tracking-[0.28em] md:text-2xl md:tracking-[0.34em]">
             Kepty Global Gateway
           </p>
@@ -29,6 +31,14 @@ export default function HomePage() {
             <br className="hidden sm:block" />
             その経験を進路とキャリアへつなげる。
           </p>
+          <div className="mt-10 grid gap-3 sm:grid-cols-2 sm:max-w-2xl">
+            <Link href="/pro/" className="btn-sand min-h-[3.4rem] bg-sand/10">
+              小・中学生向けを見る
+            </Link>
+            <Link href="/junior/" className="btn-mist min-h-[3.4rem]">
+              高・大学生向けを見る
+            </Link>
+          </div>
         </div>
       </section>
 

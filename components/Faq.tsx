@@ -19,19 +19,25 @@ const FAQS = [
 
 export function Faq() {
   return (
-    <section className="px-5 py-24 md:px-10">
+    <section className="surface-faq px-5 py-24 md:px-10">
       <div className="mx-auto max-w-page">
-        <h2 className="font-mincho text-3xl md:text-4xl">よくある質問</h2>
-        <div className="mt-12 border-t border-gold/25">
-          {FAQS.map((item) => (
-            <details key={item.q} className="faq-item border-b border-gold/25">
-              <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-6 font-mincho text-lg md:text-xl">
-                <span>{item.q}</span>
+        <p className="section-label">質問</p>
+        <h2 className="mt-4 font-mincho text-3xl md:text-4xl">よくある質問</h2>
+        <div className="mt-12 grid gap-3">
+          {FAQS.map((item, index) => (
+            <details key={item.q} className="faq-item border border-white/10 bg-charcoal/50 px-5">
+              <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-5 font-mincho text-lg md:text-xl">
+                <span className="flex gap-4">
+                  <span className="mt-1 font-mincho text-[0.78rem] tracking-[0.12em] text-gold">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span>{item.q}</span>
+                </span>
                 <span className="faq-mark mt-1 shrink-0 font-latin text-base leading-none text-gold" aria-hidden>
                   +
                 </span>
               </summary>
-              <p className="max-w-3xl pb-6 text-sm leading-relaxed text-mute md:text-base">{item.a}</p>
+              <p className="max-w-3xl pb-6 pl-10 text-sm leading-relaxed text-mute md:text-base">{item.a}</p>
             </details>
           ))}
         </div>
