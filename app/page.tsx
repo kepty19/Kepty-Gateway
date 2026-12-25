@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ConsultForm } from "@/components/ConsultForm";
+import { LogoShowcase } from "@/components/LogoShowcase";
 import { ProgramStory } from "@/components/ProgramStory";
 import { Faq } from "@/components/Faq";
 import { PROGRAM } from "@/data/program";
@@ -43,6 +44,7 @@ export default function HomePage() {
       </section>
 
       <ProgramStory />
+      <LogoShowcase />
 
       <ConsultForm
         title="質問・相談"
