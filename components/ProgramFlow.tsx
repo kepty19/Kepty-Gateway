@@ -34,8 +34,4 @@ export function ProgramFlow() {
             </li>
           ))}
         </ol>
-        <p className="mt-10 text-sm leading-relaxed text-mute">※上記は一例です。対象や時期に応じて柔軟に設計します。</p>
-      </div>
-    </section>
-  );
-}
+        <p className="mt-10 text-sm leading-relaxed text-mute">※上記は一例です。対象や時期に応じて柔軟に�
