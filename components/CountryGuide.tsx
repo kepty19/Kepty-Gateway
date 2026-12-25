@@ -14,7 +14,6 @@ import {
 
 type Props = {
   juniorItems: ListingItem[];
-  proItems: ListingItem[];
 };
 
 const MULTI = "All";
@@ -56,16 +55,15 @@ function useLiveListings(kind: ListingKind, initialItems: ListingItem[]) {
   return items;
 }
 
-export function CountryGuide({ juniorItems, proItems }: Props) {
+export function CountryGuide({ juniorItems }: Props) {
   const junior = useLiveListings("junior", juniorItems);
-  const pro = useLiveListings("pro", proItems);
   const [country, setCountry] = useState(LEAGUES[0].name);
 
   const countries = useMemo(() => {
     const names = new Set<string>([MULTI, ...LEAGUES.map((item) => item.name)]);
-    for (const item of [...junior, ...pro]) names.add(listingCountryKey(item.country));
+    for (const item of junior) names.add(listingCountryKey(item.country));
     return [...names];
-  }, [junior, pro]);
+  }, [junior]);
 
   const grouped = CONTINENTS.map((continent) => ({
     ...continent,
@@ -84,7 +82,6 @@ export function CountryGuide({ juniorItems, proItems }: Props) {
   };
 
   const juniorList = junior.filter(matchListing);
-  const proList = pro.filter(matchListing);
 
   return (
     <div>
@@ -125,7 +122,6 @@ export function CountryGuide({ juniorItems, proItems }: Props) {
         lede="渡航先・提携先のクラブ情報です。"
         items={juniorList}
       />
-      <ListingBlock items={proList} />
     </div>
   );
 }
