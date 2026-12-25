@@ -6,10 +6,9 @@ import { useEffect, useState } from "react";
 
 const LINKS = [
   { href: "/", label: "ホーム", no: "01" },
-  { href: "/#business", label: "プログラム", no: "02" },
-  { href: "/pro/", label: "小・中学生", no: "03", tone: "sand" },
-  { href: "/junior/", label: "高・大学生", no: "04", tone: "mist" },
-  { href: "/company/", label: "会社情報", no: "05" },
+  { href: "/pro/", label: "小・中学生", no: "02" },
+  { href: "/junior/", label: "高・大学生", no: "03" },
+  { href: "/company/", label: "会社情報", no: "04" },
 ];
 
 function isActive(pathname: string, href: string) {
@@ -79,8 +78,6 @@ export function Nav() {
           <nav className="mt-5 flex flex-col" aria-label="Mobile">
             {LINKS.map((link) => {
               const active = isActive(pathname, link.href);
-              const tone =
-                link.tone === "sand" ? "text-sand" : link.tone === "mist" ? "text-mist" : "text-ivory";
               return (
                 <Link
                   key={link.href}
@@ -89,7 +86,7 @@ export function Nav() {
                   onClick={() => setOpen(false)}
                 >
                   <span className="font-mincho text-[0.75rem] tracking-[0.14em] text-gold">{link.no}</span>
-                  <span className={`font-mincho text-lg tracking-[0.06em] ${active ? "text-gold" : tone}`}>
+                  <span className={`font-mincho text-lg tracking-[0.06em] ${active ? "text-gold" : "text-ivory"}`}>
                     {link.label}
                   </span>
                 </Link>

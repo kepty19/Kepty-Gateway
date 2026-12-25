@@ -114,9 +114,9 @@ export function CountryGuide({ juniorItems, proItems }: Props) {
 
   return (
     <div>
-      <div className="space-y-8 border border-mist/15 bg-[#0a1826]/70 p-5 md:p-7">
+      <div className="space-y-8 border border-sand/15 bg-[#16140e]/70 p-5 md:p-7">
         <div>
-          <p className="mb-3 font-mincho text-sm tracking-[0.08em] text-mist">対象</p>
+          <p className="mb-3 font-mincho text-sm tracking-[0.08em] text-sand">対象</p>
           <CountryChip
             name={MULTI}
             active={country === MULTI}
@@ -125,7 +125,7 @@ export function CountryGuide({ juniorItems, proItems }: Props) {
         </div>
         {grouped.map((group) => (
           <div key={group.id}>
-            <p className="mb-3 font-mincho text-sm tracking-[0.08em] text-mist">{group.labelJa}</p>
+            <p className="mb-3 font-mincho text-sm tracking-[0.08em] text-sand">{group.labelJa}</p>
             <div className="flex min-w-0 flex-wrap gap-2">
               {group.countries.map((name) => (
                 <CountryChip
@@ -149,12 +149,12 @@ export function CountryGuide({ juniorItems, proItems }: Props) {
 
       {league && category ? (
         <section className="mt-8 border border-white/10 bg-ink/35 p-6 md:p-8">
-          <p className="section-label text-mist">リーグ・移籍情報</p>
+          <p className="section-label text-sand">リーグ・移籍情報</p>
           <p className="mt-3 text-sm leading-relaxed text-mute">
             リーグ時期、移籍期間、外国人枠、ビザなどの情報です。
           </p>
 
-          <p className="mb-3 mt-8 font-mincho text-[0.8rem] tracking-[0.12em] text-mist">カテゴリー</p>
+          <p className="mb-3 mt-8 font-mincho text-[0.8rem] tracking-[0.12em] text-sand">カテゴリー</p>
           <div className="flex min-w-0 flex-wrap gap-2">
             {GENDERS.map((item) => (
               <button
@@ -163,8 +163,8 @@ export function CountryGuide({ juniorItems, proItems }: Props) {
                 onClick={() => selectGender(item.id)}
                 className={`border px-3 py-2 font-mincho text-[0.82rem] tracking-[0.04em] transition ${
                   gender === item.id
-                    ? "border-mist bg-mist/15 text-ivory"
-                    : "border-white/10 text-mute hover:border-mist/50"
+                    ? "border-sand bg-sand/15 text-ivory"
+                    : "border-white/10 text-mute hover:border-sand/50"
                 }`}
               >
                 {item.label}
@@ -179,8 +179,8 @@ export function CountryGuide({ juniorItems, proItems }: Props) {
                 onClick={() => setCategoryId(item.id)}
                 className={`border px-3 py-2 font-mincho text-[0.82rem] tracking-[0.04em] transition ${
                   category.id === item.id
-                    ? "border-mist bg-mist/15 text-ivory"
-                    : "border-white/10 text-mute hover:border-mist/50"
+                    ? "border-sand bg-sand/15 text-ivory"
+                    : "border-white/10 text-mute hover:border-sand/50"
                 }`}
               >
                 {item.name}
@@ -190,16 +190,16 @@ export function CountryGuide({ juniorItems, proItems }: Props) {
 
           <div className="mt-8 grid gap-4 md:grid-cols-2">
             <InfoCard label="リーグの時期" body={category.leaguePeriod} />
-            <div className="border border-mist/15 bg-[#0a1826]/80 p-5">
-              <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-mist">移籍期間</p>
+            <div className="border border-sand/15 bg-[#16140e]/80 p-5">
+              <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-sand">移籍期間</p>
               <p className="text-sm">夏 {category.summerWindow}</p>
               <p className="mt-1 text-sm">冬 {category.winterWindow}</p>
             </div>
-            <div className="border border-mist/15 bg-[#0a1826]/80 p-5">
-              <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-mist">外国人枠</p>
+            <div className="border border-sand/15 bg-[#16140e]/80 p-5">
+              <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-sand">外国人枠</p>
               <p>{category.foreignCap}</p>
               {category.asianQuota ? (
-                <p className="mt-3 border-t border-mist/20 pt-3 text-sm text-mist">{category.asianQuota}</p>
+                <p className="mt-3 border-t border-sand/20 pt-3 text-sm text-sand">{category.asianQuota}</p>
               ) : (
                 <p className="mt-3 text-sm text-mute/70">アジア専用枠なし</p>
               )}
@@ -243,8 +243,8 @@ export function CountryGuide({ juniorItems, proItems }: Props) {
 
 function InfoCard({ label, body, mute }: { label: string; body: string; mute?: boolean }) {
   return (
-    <div className="border border-mist/15 bg-[#0a1826]/80 p-5">
-      <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-mist">{label}</p>
+    <div className="border border-sand/15 bg-[#16140e]/80 p-5">
+      <p className="mb-2 font-mincho text-[0.8rem] tracking-[0.12em] text-sand">{label}</p>
       <p className={mute ? "text-sm leading-relaxed text-mute" : undefined}>{body}</p>
     </div>
   );
@@ -265,7 +265,7 @@ function ListingBlock({
 }) {
   return (
     <section className="mt-8 border border-white/10 bg-ink/35 p-6 md:p-8">
-      <p className="section-label text-mist">{title}</p>
+      <p className="section-label text-sand">{title}</p>
       <p className="mt-3 text-sm leading-relaxed text-mute">{lede}</p>
       {period && onPeriod ? (
         <div className="mt-6 flex flex-wrap gap-2">
@@ -275,7 +275,7 @@ function ListingBlock({
               type="button"
               onClick={() => onPeriod(item.id)}
               className={`border px-3 py-1.5 font-mincho text-[0.82rem] tracking-[0.08em] ${
-                period === item.id ? "border-mist bg-mist/15 text-ivory" : "border-white/10 text-mute"
+                period === item.id ? "border-sand bg-sand/15 text-ivory" : "border-white/10 text-mute"
               }`}
             >
               {item.label}
@@ -326,7 +326,7 @@ function CountryChip({
       type="button"
       onClick={onSelect}
       className={`flex items-center gap-2.5 border px-3 py-2 transition ${
-        active ? "border-mist bg-mist/15 text-ivory" : "border-white/10 text-mute hover:border-mist/50"
+        active ? "border-sand bg-sand/15 text-ivory" : "border-white/10 text-mute hover:border-sand/50"
       }`}
     >
       {flag ? <Flag code={flag} name={name} /> : null}
