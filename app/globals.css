@@ -86,18 +86,6 @@ select {
     linear-gradient(180deg, #081422 0%, #07101a 100%);
 }
 
-.surface-clubs {
-  background:
-    radial-gradient(680px 260px at 10% 0%, rgba(142, 173, 192, 0.1), transparent 52%),
-    linear-gradient(180deg, #0a1622 0%, #081018 100%);
-}
-
-.surface-sponsors {
-  background:
-    radial-gradient(680px 260px at 90% 0%, rgba(197, 160, 89, 0.1), transparent 52%),
-    linear-gradient(180deg, #10140f 0%, #0c1210 100%);
-}
-
 .surface-consult {
   background:
     radial-gradient(640px 240px at 0% 100%, rgba(197, 160, 89, 0.1), transparent 50%),
