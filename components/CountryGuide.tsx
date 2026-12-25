@@ -20,11 +20,11 @@ type Props = {
   proItems: ListingItem[];
 };
 
-const MULTI = "複数国";
+const MULTI = "All";
 
 function listingCountryKey(country: string) {
   const label = countryMeta(country).label;
-  return label === "複数国" || country === "All" || country === "ALL" ? MULTI : label;
+  return label === "All" || country === "All" || country === "ALL" || country === "複数国" ? MULTI : label;
 }
 
 function useLiveListings(kind: ListingKind, initialItems: ListingItem[]) {
@@ -220,7 +220,7 @@ export function CountryGuide({ juniorItems, proItems }: Props) {
         </section>
       ) : (
         <p className="mt-8 text-sm leading-relaxed text-mute">
-          この対象には、国別のリーグ・移籍情報はありません。複数国向けの掲載情報を表示しています。
+          この対象には、国別のリーグ・移籍情報はありません。Allの掲載情報を表示しています。
         </p>
       )}
 

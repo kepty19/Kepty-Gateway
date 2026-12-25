@@ -72,7 +72,7 @@ export function ProgramValues() {
   return (
     <section id="value" className="surface-senior scroll-mt-28 px-5 py-24 md:px-10">
       <div className="mx-auto min-w-0 max-w-page">
-        <p className="section-label text-mist">01　価値</p>
+        <p className="section-label text-mist">価値</p>
         <h2 className="mt-4 max-w-3xl font-mincho text-3xl leading-snug md:text-4xl">{PLAYER_VALUES.title}</h2>
         <p className="mt-4 max-w-3xl text-sm leading-relaxed text-mute md:text-base">{PLAYER_VALUES.lede}</p>
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ivory/85">
@@ -88,7 +88,7 @@ export function ProgramValues() {
                 </div>
                 <div>
                   <p className="font-mincho text-[0.75rem] tracking-[0.14em] text-mist">
-                    {step.no}　{step.label}
+                    {step.label}
                   </p>
                   <h3 className="mt-2 font-mincho text-xl">{step.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-mute">{step.note}</p>
@@ -142,7 +142,7 @@ export function ProgramValues() {
                   <section className="border border-gold/25 bg-gold/5 p-5">
                     <div className="flex items-center gap-3 text-gold">
                       <ProgramIcon />
-                      <p className="font-mincho text-[0.78rem] tracking-[0.14em]">03　プログラムの中身</p>
+                      <p className="font-mincho text-[0.78rem] tracking-[0.14em]">プログラムの中身</p>
                     </div>
                     <h3 className="mt-4 font-mincho text-2xl">{outcome.programTitle}</h3>
                     <p className="mt-3 text-sm leading-relaxed text-mute">

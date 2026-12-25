@@ -6,7 +6,7 @@ export function ThemeExamples() {
   return (
     <section id="themes" className="surface-themes scroll-mt-28 px-5 py-24 md:px-10">
       <div className="mx-auto min-w-0 max-w-page">
-        <p className="section-label text-sand">03　テーマ</p>
+        <p className="section-label text-sand">テーマ</p>
         <h2 className="mt-4 font-mincho text-3xl leading-snug md:text-4xl">問い・テーマの例</h2>
         <p className="mt-4 max-w-3xl text-sm leading-relaxed text-mute md:text-base">
           高校・大学生は、関心と進路に合わせて問いを設定します。現地での調査と提案を、志望学部や就職先の文脈へつなげます。

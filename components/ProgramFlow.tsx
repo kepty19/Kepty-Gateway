@@ -4,7 +4,7 @@ export function ProgramFlow() {
   return (
     <section id="program" className="surface-flow scroll-mt-28 px-5 py-24 md:px-10">
       <div className="mx-auto min-w-0 max-w-page">
-        <p className="section-label">02　流れ</p>
+        <p className="section-label">流れ</p>
         <h2 className="mt-4 font-mincho text-3xl leading-snug md:text-4xl">プログラムの流れ</h2>
         <p className="mt-4 max-w-3xl text-sm leading-relaxed text-mute md:text-base">
           渡航前の仮説構築から帰国後のアウトプットまでを一気通貫で設計します。3つのフェーズをやり切ることで、実体験と経験をその後の武器へ昇華します。事前・事後のフェーズは、進学や就職に強みのある人員が担当します。

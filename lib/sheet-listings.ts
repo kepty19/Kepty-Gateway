@@ -28,9 +28,9 @@ type CountryMeta = {
 };
 
 const COUNTRY_META: Record<string, CountryMeta> = {
-  All: { label: "複数国" },
-  ALL: { label: "複数国" },
-  複数国: { label: "複数国" },
+  All: { label: "All" },
+  ALL: { label: "All" },
+  複数国: { label: "All" },
   スペイン: { label: "スペイン", flag: "es", continent: "europe" },
   Spain: { label: "スペイン", flag: "es", continent: "europe" },
   イングランド: { label: "イングランド", flag: "gb-eng", continent: "europe" },

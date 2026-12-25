@@ -10,7 +10,7 @@ export function ProgramStory() {
     <>
       <section id="purpose" className="surface-purpose scroll-mt-28 px-5 py-24 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
-          <p className="section-label">01　目的</p>
+          <p className="section-label">目的</p>
           <h2 className="mt-4 max-w-3xl font-mincho text-3xl leading-snug md:text-4xl">{PURPOSE.title}</h2>
           <div className="mt-6 max-w-3xl space-y-5 text-sm leading-[2] text-mute md:text-base">
             <p>{PURPOSE.paragraphs[0]}</p>
@@ -21,7 +21,7 @@ export function ProgramStory() {
 
       <section id="business" className="surface-overview scroll-mt-28 px-5 py-24 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
-          <p className="section-label text-sand">02　サービス概要</p>
+          <p className="section-label text-sand">サービス概要</p>
           <h2 className="mt-4 font-mincho text-3xl leading-snug md:text-4xl">{BUSINESS.title}</h2>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-mute md:text-base">{BUSINESS.lede}</p>
 
@@ -59,7 +59,7 @@ export function ProgramStory() {
 
       <section id="destinations" className="surface-destinations scroll-mt-28 px-5 py-24 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
-          <p className="section-label text-mist">03　渡航先</p>
+          <p className="section-label text-mist">渡航先</p>
           <h2 className="mt-4 font-mincho text-3xl leading-snug md:text-4xl">海外渡航先・訪問クラブの例</h2>
           <p className="mt-4 max-w-3xl text-sm leading-relaxed text-mute md:text-base">
             育成・市場・文化が異なるタイ・オーストラリア・スペインを起点に、多様な現地クラブでの実践機会を提供します。今後も提携先を世界各国へ広げ、選択肢を拡充していきます。

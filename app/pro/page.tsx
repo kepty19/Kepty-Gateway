@@ -92,7 +92,7 @@ export default function ProPage() {
 
       <section className="surface-youth px-5 py-20 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
-          <p className="font-mincho text-[0.78rem] tracking-[0.16em] text-sand">01　概要</p>
+          <p className="font-mincho text-[0.78rem] tracking-[0.16em] text-sand">概要</p>
           <p className="mt-6 max-w-3xl text-sm leading-[1.95] text-mute md:text-base">{overview.body}</p>
 
           <h3 className="mt-14 font-mincho text-2xl leading-snug md:text-3xl">この年代で得られること</h3>
@@ -114,11 +114,7 @@ export default function ProPage() {
 
       <section id="countries" className="scroll-mt-28 bg-[#10140f] px-5 py-20 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
-          <p className="font-mincho text-[0.78rem] tracking-[0.16em] text-sand">02　国別情報</p>
-          <h2 className="mt-4 mb-4 font-mincho text-3xl md:text-4xl">国別のリーグ・留学・掲載先</h2>
-          <p className="mb-10 max-w-2xl text-sm leading-relaxed text-mute">
-            国を選ぶと、リーグ・移籍情報、留学・イベント情報、企業・クラブ・代理人を同じ画面で確認できます。
-          </p>
+          <h2 className="mb-10 font-mincho text-3xl md:text-4xl">掲載先のクラブ</h2>
           <CountryGuide juniorItems={JUNIOR_LISTINGS} proItems={PRO_LISTINGS} />
         </div>
       </section>
