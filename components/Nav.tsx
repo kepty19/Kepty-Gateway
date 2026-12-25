@@ -5,7 +5,7 @@ import { useState } from "react";
 
 const LINKS = [
   { href: "/", label: "ホーム" },
-  { href: "/#paths", label: "プログラム" },
+  { href: "/#business", label: "プログラム" },
   { href: "/pro/", label: "小・中学生" },
   { href: "/junior/", label: "高・大学生" },
   { href: "/company/", label: "会社情報" },

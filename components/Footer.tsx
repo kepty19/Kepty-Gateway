@@ -8,7 +8,7 @@ export function Footer() {
         <div>
           <p className="mb-3 font-mincho text-sm tracking-[0.08em] text-gold">Kepty Global Gateway</p>
           <p className="max-w-md text-sm leading-relaxed text-mute">
-            リアルな体験を、グローバルの場で。
+            唯一無二の体験を、グローバルの場で。
           </p>
           <div className="mt-5 flex flex-wrap gap-4 font-mincho text-[0.82rem] tracking-[0.06em]">
             <Link href="/pro/" className="text-sand hover:text-gold-bright">

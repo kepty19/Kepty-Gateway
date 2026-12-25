@@ -28,7 +28,7 @@ export default function ProPage() {
           <PageTrail
             items={[
               { href: "/", label: "ホーム" },
-              { href: "/#paths", label: "探求プログラム" },
+              { href: "/#business", label: "サービス概要" },
               { label: "小・中学生向け" },
             ]}
           />

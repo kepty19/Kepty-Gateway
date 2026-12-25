@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     "海外クラブの現場でリアルな体験を積み、進路とキャリア形成へつなげるグローバル キャリア探求プログラム。株式会社Kepty",
   openGraph: {
     title: "Kepty Global Gateway",
-    description: "リアルな体験を、グローバルの場で。",
+    description: "唯一無二の体験を、グローバルの場で。",
     url: SITE.url,
     siteName: SITE.name,
     images: [{ url: "/assets/hero-pitch.jpg" }],

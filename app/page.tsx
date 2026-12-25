@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ConsultForm } from "@/components/ConsultForm";
 import { ProgramStory } from "@/components/ProgramStory";
 import { Faq } from "@/components/Faq";
@@ -22,7 +21,7 @@ export default function HomePage() {
           </p>
           <p className="mb-4 font-mincho text-sm tracking-[0.12em] text-gold md:text-base">{PROGRAM.name}</p>
           <h1 className="font-mincho text-[clamp(1.7rem,4.6vw,3.75rem)] leading-[1.35]">
-            リアルな体験を、
+            唯一無二の体験を、
             <br />
             グローバルの場で。
           </h1>
@@ -31,14 +30,6 @@ export default function HomePage() {
             <br className="hidden sm:block" />
             その経験を進路とキャリアへつなげる。
           </p>
-          <div className="mt-10 grid gap-3 sm:grid-cols-2 sm:max-w-2xl">
-            <Link href="/pro/" className="btn-sand min-h-[3.4rem] bg-sand/10">
-              小・中学生向けを見る
-            </Link>
-            <Link href="/junior/" className="btn-mist min-h-[3.4rem]">
-              高・大学生向けを見る
-            </Link>
-          </div>
         </div>
       </section>
 

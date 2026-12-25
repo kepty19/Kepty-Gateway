@@ -4,7 +4,6 @@ const ITEMS = [
   { href: "#value", label: "01 価値" },
   { href: "#program", label: "02 流れ" },
   { href: "#themes", label: "03 テーマ" },
-  { href: "#countries", label: "04 国別情報" },
 ];
 
 export function JuniorNav() {
