@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { ConsultForm } from "@/components/ConsultForm";
-import { JuniorNav } from "@/components/JuniorNav";
 import { PageTrail } from "@/components/PageTrail";
-import { PathSwitch } from "@/components/PathSwitch";
 import { ProgramFlow } from "@/components/ProgramFlow";
 import { ProgramValues } from "@/components/ProgramValues";
 import { ThemeExamples } from "@/components/ThemeExamples";
@@ -40,13 +38,9 @@ export default function JuniorPage() {
         </div>
       </section>
 
-      <JuniorNav />
-
       <ProgramValues />
       <ProgramFlow />
       <ThemeExamples />
-
-      <PathSwitch current="junior" />
 
       <ConsultForm
         title="質問・相談"

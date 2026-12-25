@@ -2,7 +2,7 @@ import { PHASES } from "@/data/program";
 
 export function ProgramFlow() {
   return (
-    <section id="program" className="surface-flow scroll-mt-36 px-5 py-24 md:px-10">
+    <section id="program" className="surface-flow scroll-mt-28 px-5 py-24 md:px-10">
       <div className="mx-auto min-w-0 max-w-page">
         <p className="section-label">02　流れ</p>
         <h2 className="mt-4 font-mincho text-3xl leading-snug md:text-4xl">プログラムの流れ</h2>
@@ -31,12 +31,10 @@ export function ProgramFlow() {
                   </li>
                 ))}
               </ul>
-              {"note" in phase && phase.note ? (
-                <p className="mt-5 text-xs leading-relaxed text-mute/75">{phase.note}</p>
-              ) : null}
             </li>
           ))}
         </ol>
+        <p className="mt-10 text-sm leading-relaxed text-mute">※上記は一例です。対象や時期に応じて柔軟に設計します。</p>
       </div>
     </section>
   );

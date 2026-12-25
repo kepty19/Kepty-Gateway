@@ -4,7 +4,7 @@ const COLUMNS = ["No.", "種別", "問い・テーマ", "渡航先", "出口の�
 
 export function ThemeExamples() {
   return (
-    <section id="themes" className="surface-themes scroll-mt-36 px-5 py-24 md:px-10">
+    <section id="themes" className="surface-themes scroll-mt-28 px-5 py-24 md:px-10">
       <div className="mx-auto min-w-0 max-w-page">
         <p className="section-label text-sand">03　テーマ</p>
         <h2 className="mt-4 font-mincho text-3xl leading-snug md:text-4xl">問い・テーマの例</h2>

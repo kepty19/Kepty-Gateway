@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { ConsultForm } from "@/components/ConsultForm";
 import { PageTrail } from "@/components/PageTrail";
-import { PathSwitch } from "@/components/PathSwitch";
 import { BUSINESS, PLAYER_VALUES, PROGRAM } from "@/data/program";
 import { withBasePath } from "@/lib/paths";
 
@@ -60,8 +59,6 @@ export default function ProPage() {
           </div>
         </div>
       </section>
-
-      <PathSwitch current="pro" />
 
       <ConsultForm
         title="質問・相談"
