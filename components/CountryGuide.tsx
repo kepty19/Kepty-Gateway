@@ -2,7 +2,6 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { Flag } from "@/components/Flag";
-import { ListingDisclaimer } from "@/components/ListingDisclaimer";
 import { CONTINENTS } from "@/data/continents";
 import { LEAGUES } from "@/data/leagues";
 import {
@@ -126,12 +125,7 @@ export function CountryGuide({ juniorItems, proItems }: Props) {
         lede="渡航先・提携先のクラブ情報です。"
         items={juniorList}
       />
-      <ListingBlock
-        title="企業・クラブ・代理人"
-        lede="海外挑戦に関連する企業、クラブ、代理人の情報です。"
-        items={proList}
-      />
-      <ListingDisclaimer />
+      <ListingBlock items={proList} />
     </div>
   );
 }
@@ -142,17 +136,17 @@ function ListingBlock({
   items,
 }: {
   title?: string;
-  lede: string;
+  lede?: string;
   items: ListingItem[];
 }) {
   return (
     <section className="mt-8 border border-white/10 bg-ink/35 p-6 md:p-8">
       {title ? <p className="section-label text-sand">{title}</p> : null}
-      <p className={`${title ? "mt-3 " : ""}text-sm leading-relaxed text-mute`}>{lede}</p>
+      {lede ? <p className={`${title ? "mt-3 " : ""}text-sm leading-relaxed text-mute`}>{lede}</p> : null}
       {items.length === 0 ? (
-        <p className="mt-6 text-sm text-mute">この国の掲載先はありません。</p>
+        <p className={`${lede || title ? "mt-6 " : ""}text-sm text-mute`}>この国の掲載先はありません。</p>
       ) : (
-        <div className="mt-6 grid gap-4 md:grid-cols-2">
+        <div className={`${lede || title ? "mt-6 " : ""}grid gap-4 md:grid-cols-2`}>
           {items.map((item) => {
             return (
               <article key={`${item.name}-${item.country}`} className="border border-white/10 bg-charcoal/70 p-6">
