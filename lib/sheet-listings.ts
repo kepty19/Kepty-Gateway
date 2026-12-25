@@ -43,6 +43,11 @@ const COUNTRY_META: Record<string, CountryMeta> = {
   Thailand: { label: "タイ", flag: "th", continent: "asia" },
   マレーシア: { label: "マレーシア", flag: "my", continent: "asia" },
   Malaysia: { label: "マレーシア", flag: "my", continent: "asia" },
+  シンガポール: { label: "シンガポール", flag: "sg", continent: "asia" },
+  Singapore: { label: "シンガポール", flag: "sg", continent: "asia" },
+  韓国: { label: "韓国", flag: "kr", continent: "asia" },
+  Korea: { label: "韓国", flag: "kr", continent: "asia" },
+  "South Korea": { label: "韓国", flag: "kr", continent: "asia" },
   オーストラリア: { label: "オーストラリア", flag: "au", continent: "oceania" },
   Australia: { label: "オーストラリア", flag: "au", continent: "oceania" },
 };

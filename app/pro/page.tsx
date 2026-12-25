@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { ConsultForm } from "@/components/ConsultForm";
 import { CountryGuide } from "@/components/CountryGuide";
 import { PageTrail } from "@/components/PageTrail";
-import { JUNIOR_LISTINGS } from "@/data/listings-data";
 import { BUSINESS, PLAYER_VALUES, PROGRAM } from "@/data/program";
 import { withBasePath } from "@/lib/paths";
 
@@ -115,7 +114,7 @@ export default function ProPage() {
       <section id="countries" className="scroll-mt-28 bg-[#10140f] px-5 py-20 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
           <h2 className="mb-10 font-mincho text-3xl md:text-4xl">掲載先のクラブ</h2>
-          <CountryGuide juniorItems={JUNIOR_LISTINGS} />
+          <CountryGuide />
         </div>
       </section>
 

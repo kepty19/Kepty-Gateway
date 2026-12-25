@@ -33,7 +33,7 @@ export default function JuniorPage() {
           <p className="font-mincho text-[0.78rem] tracking-[0.16em] text-mist">高・大学生向け</p>
           <h1 className="mt-4 max-w-3xl font-mincho text-4xl leading-tight md:text-5xl">進路とキャリアへつなげる</h1>
           <p className="mt-6 max-w-2xl leading-relaxed text-mute">
-            唯一無二の国際経験がここに。海外クラブの現場で問いを深め、その経験を進路とキャリア形成へつなげるプログラムです。
+            唯一無二の国際経験がここに。海外クラブの現場で問いを深め、その経験を進路とキャリア形成へつなげるキャリア探求プログラムです。
           </p>
         </div>
       </section>
