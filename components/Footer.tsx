@@ -10,14 +10,6 @@ export function Footer() {
           <p className="max-w-md text-sm leading-relaxed text-mute">
             唯一無二の体験を、グローバルの場で。
           </p>
-          <div className="mt-5 flex flex-wrap gap-4 font-mincho text-[0.82rem] tracking-[0.06em]">
-            <Link href="/pro/" className="text-sand hover:text-gold-bright">
-              小・中学生向け
-            </Link>
-            <Link href="/junior/" className="text-mist hover:text-gold-bright">
-              高・大学生向け
-            </Link>
-          </div>
         </div>
         <div className="flex flex-wrap gap-x-8 gap-y-2 font-mincho text-[0.82rem] tracking-[0.06em] text-mute">
           <Link href="/company/" className="hover:text-gold">

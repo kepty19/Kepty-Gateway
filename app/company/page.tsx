@@ -24,21 +24,6 @@ function Fact({
   );
 }
 
-function InstagramIcon({ className }: { className?: string }) {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      aria-hidden="true"
-      className={className}
-      fill="currentColor"
-    >
-      <path d="M12 7.2A4.8 4.8 0 1 0 16.8 12 4.8 4.8 0 0 0 12 7.2Zm0 7.92A3.12 3.12 0 1 1 15.12 12 3.12 3.12 0 0 1 12 15.12Z" />
-      <path d="M17.04 2.16H6.96A4.8 4.8 0 0 0 2.16 6.96v10.08a4.8 4.8 0 0 0 4.8 4.8h10.08a4.8 4.8 0 0 0 4.8-4.8V6.96a4.8 4.8 0 0 0-4.8-4.8Zm3.12 14.88a3.12 3.12 0 0 1-3.12 3.12H6.96a3.12 3.12 0 0 1-3.12-3.12V6.96A3.12 3.12 0 0 1 6.96 3.84h10.08a3.12 3.12 0 0 1 3.12 3.12Z" />
-      <circle cx="17.52" cy="6.48" r="1.14" />
-    </svg>
-  );
-}
-
 export default function CompanyPage() {
   return (
     <main className="pt-24">
@@ -65,15 +50,6 @@ export default function CompanyPage() {
                   </p>
                 ))}
               </div>
-              <a
-                href={FOUNDER.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-6 inline-flex max-w-full items-start gap-2.5 text-sm leading-snug text-gold hover:text-gold-bright"
-              >
-                <InstagramIcon className="mt-0.5 h-5 w-5 shrink-0" />
-                <span>{FOUNDER.instagramLabel}</span>
-              </a>
             </Fact>
             <Fact label="Email">
               <p>{SITE.email}</p>
