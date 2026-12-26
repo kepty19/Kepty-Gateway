@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { PageTrail } from "@/components/PageTrail";
-import { FOUNDER } from "@/data/founder";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "会社情報",
-  description: "株式会社Kepty 代表 梶山 知裕。",
+  description: "株式会社Keptyの会社情報。",
 };
 
 function Fact({
@@ -41,15 +40,8 @@ export default function CompanyPage() {
             <Fact label="サービス">
               <p>{SITE.name}</p>
             </Fact>
-            <Fact label="代表">
-              <p className="text-xl md:text-2xl">{FOUNDER.nameJa}</p>
-              <div className="mt-5 space-y-4 text-sm leading-[1.95] text-mute md:text-base">
-                {FOUNDER.paragraphs.map((paragraph) => (
-                  <p key={paragraph} className="leading-[1.95]">
-                    {paragraph}
-                  </p>
-                ))}
-              </div>
+            <Fact label="住所">
+              <p>{SITE.address}</p>
             </Fact>
             <Fact label="Email">
               <p>{SITE.email}</p>
