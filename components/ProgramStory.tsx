@@ -31,7 +31,7 @@ export function ProgramStory() {
               href="/pro/"
               className="group flex min-h-[320px] flex-col border border-sand/25 bg-[linear-gradient(165deg,#1c1912_0%,#12160f_100%)] p-7 transition hover:border-sand md:p-8"
             >
-              <h3 className="font-mincho text-3xl leading-snug">小・中学生向けはこちら</h3>
+              <h3 className="font-mincho text-2xl leading-snug md:text-3xl">小・中学生向けはこちら</h3>
               <p className="mt-4 flex-1 text-sm leading-[1.9] text-mute">{youth.body}</p>
               <p className="mt-8 font-mincho text-[0.88rem] tracking-[0.08em] text-sand">このページへ進む →</p>
             </Link>

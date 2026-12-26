@@ -5,7 +5,7 @@ export function Destinations() {
     <section id="destinations" className="surface-destinations scroll-mt-28 px-5 py-24 md:px-10">
       <div className="mx-auto min-w-0 max-w-page">
         <p className="section-label text-sand">渡航先</p>
-        <h2 className="mt-4 font-mincho text-3xl leading-snug md:text-4xl">海外渡航先・訪問クラブの例</h2>
+        <h2 className="mt-4 font-mincho text-3xl leading-snug md:text-4xl">渡航先・訪問クラブの例</h2>
         <p className="mt-4 max-w-3xl text-sm leading-relaxed text-mute md:text-base">
           育成・市場・文化が異なるタイ・オーストラリア・スペインを起点に、多様な現地クラブでの実践機会を提供します。今後も提携先を世界各国へ広げ、選択肢を拡充していきます。
         </p>

@@ -104,20 +104,20 @@ export default function ProPage() {
       <section className="surface-youth px-5 py-20 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
           <p className="font-mincho text-[0.78rem] tracking-[0.16em] text-sand">概要</p>
-          <p className="mt-6 max-w-3xl text-sm leading-[1.95] text-mute md:text-base">
+          <p className="mt-6 max-w-3xl leading-relaxed text-mute">
             異文化でのプレーや生活を通じ、キャリアの早い段階で原体験と視野の幅を築きます。
           </p>
 
-          <h3 className="mt-14 font-mincho text-2xl leading-snug md:text-3xl">プログラムを通して得られること</h3>
+          <h3 className="mt-14 font-mincho text-2xl leading-snug md:text-3xl">得られる収穫</h3>
           <div className="mt-8 grid gap-4 md:grid-cols-2">
             {values.points.map((point, index) => {
               const Icon = VALUE_ICONS[index];
               return (
-                <article key={point} className="border border-sand/20 bg-[#16140e]/80 p-6">
-                  <div className="text-sand">
+                <article key={point} className="flex items-center gap-4 border border-sand/20 bg-[#16140e]/80 px-5 py-4">
+                  <div className="shrink-0 text-sand">
                     <Icon />
                   </div>
-                  <p className="mt-4 text-sm leading-relaxed text-ivory md:text-base">{point}</p>
+                  <p className="text-sm leading-relaxed text-ivory md:text-base">{point}</p>
                 </article>
               );
             })}
