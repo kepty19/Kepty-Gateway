@@ -25,11 +25,6 @@ export default function HomePage() {
             <br />
             グローバルの場で。
           </h1>
-          <p className="mt-6 max-w-2xl text-[1.05rem] leading-relaxed text-mute md:text-lg">
-            海外クラブの現場で問いを深め、
-            <br className="hidden sm:block" />
-            その経験を進路とキャリアへつなげる。
-          </p>
         </div>
       </section>
 

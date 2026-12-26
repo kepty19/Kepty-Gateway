@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ConsultForm } from "@/components/ConsultForm";
 import { CountryGuide } from "@/components/CountryGuide";
+import { Destinations } from "@/components/Destinations";
 import { PageTrail } from "@/components/PageTrail";
 import { ProgramFlow } from "@/components/ProgramFlow";
 import { ProgramValues } from "@/components/ProgramValues";
@@ -42,6 +43,7 @@ export default function JuniorPage() {
       <ProgramValues />
       <ProgramFlow />
       <ThemeExamples />
+      <Destinations />
 
       <section id="countries" className="scroll-mt-28 bg-[#10140f] px-5 py-20 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
