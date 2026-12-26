@@ -51,8 +51,8 @@ export default function JuniorPage() {
       </section>
 
       <ConsultForm
-        title="質問・相談"
-        lede="グローバル キャリア探求プログラムについて、まずは個別相談から可能です。お気軽にご相談ください。"
+        title="お問い合わせ"
+        lede="まずは個別相談から可能です。お気軽にご相談ください。"
         context="Junior"
       />
     </main>

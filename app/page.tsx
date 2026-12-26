@@ -36,7 +36,7 @@ export default function HomePage() {
       <ProgramStory />
 
       <ConsultForm
-        title="質問・相談"
+        title="お問い合わせ"
         lede="グローバル キャリア探求プログラムについて、お気軽にご相談ください。小・中学生、高校生、大学生、保護者の方まで、まずは非公開の個別相談から可能です。"
         context="Gateway"
       />

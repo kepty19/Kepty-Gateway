@@ -53,7 +53,9 @@ export function CountryGuide() {
 
       <section className="mt-8 border border-white/10 bg-ink/35 p-6 md:p-8">
         <p className="text-sm leading-relaxed text-mute">渡航先・提携先のクラブ情報です。</p>
-        <p className="mt-6 font-mincho text-2xl tracking-[0.04em] text-ivory">Coming soon..</p>
+        <p className="mt-6 text-sm leading-relaxed text-mute md:text-base">
+          現在最新情報へアップデート中です。恐れ入りますが、詳細情報に関しては、以下のお問い合わせからお気軽にご連絡ください。
+        </p>
       </section>
     </div>
   );

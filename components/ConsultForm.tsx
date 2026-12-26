@@ -21,9 +21,6 @@ type Field = {
 
 const FIELDS: Field[] = [
   { name: "name", label: "お名前", kind: "text", autoComplete: "name" },
-  { name: "年齢", label: "年齢", kind: "text", inputMode: "numeric" },
-  { name: "現所属（前所属）チーム", label: "現所属（前所属）チーム", kind: "text" },
-  { name: "ポジション", label: "ポジション", kind: "text" },
   { name: "email", label: "メールアドレス", kind: "email", autoComplete: "email" },
   { name: "message", label: "内容", kind: "textarea", rows: 5 },
 ];
@@ -105,7 +102,7 @@ export function ConsultForm({ id = "consult", title, lede, context }: Props) {
     <section id={id} className="surface-consult scroll-mt-28 px-5 py-20 md:px-10">
       <div className="mx-auto grid min-w-0 max-w-page gap-12 md:grid-cols-2">
         <div>
-          <p className="section-label">相談</p>
+          <p className="section-label">お問い合わせ</p>
           <h2 className="mt-4 break-words font-mincho text-3xl leading-snug md:text-4xl">{title}</h2>
           <p className="mt-4 max-w-xl leading-relaxed text-mute">{lede}</p>
         </div>
