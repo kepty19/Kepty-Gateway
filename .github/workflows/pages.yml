@@ -29,7 +29,6 @@ jobs:
       - run: npm run build
         env:
           CI: true
-          NEXT_PUBLIC_BASE_PATH: /Kepty-Gateway
       - name: Prepare Pages files
         run: |
           if [ -f CNAME ]; then
@@ -64,4 +63,4 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./out
           force_orphan: true
-          cname: keptyfootballclub.com
+          cname: keptyglobal.com

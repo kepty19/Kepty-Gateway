@@ -1,6 +1,6 @@
 export const SITE = {
   name: "Kepty Global Gateway",
-  url: "https://kepty19.github.io/Kepty-Gateway",
+  url: "https://keptyglobal.com",
   email: "contact@kepty.co",
   company: "株式会社Kepty",
   address: "東京都中央区銀座一丁目22番11号　銀座大竹ビジデンス 2階",
