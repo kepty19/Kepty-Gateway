@@ -64,15 +64,11 @@ select {
 }
 
 .surface-purpose {
-  background:
-    radial-gradient(700px 280px at 12% 0%, rgba(197, 160, 89, 0.08), transparent 55%),
-    linear-gradient(180deg, #090d12 0%, #0b1016 100%);
+  background: linear-gradient(180deg, #07090d 0%, #090d12 100%);
 }
 
 .surface-overview {
-  background:
-    radial-gradient(640px 260px at 90% 10%, rgba(216, 195, 154, 0.08), transparent 50%),
-    linear-gradient(180deg, #10160f 0%, #0c1410 100%);
+  background: linear-gradient(180deg, #090d12 0%, #0b1016 100%);
 }
 
 .surface-paths {
@@ -81,19 +77,19 @@ select {
 }
 
 .surface-destinations {
-  background:
-    radial-gradient(720px 280px at 80% 0%, rgba(142, 173, 192, 0.1), transparent 52%),
-    linear-gradient(180deg, #081422 0%, #07101a 100%);
+  background: linear-gradient(180deg, #0b120f 0%, #10140f 100%);
 }
 
 .surface-consult {
-  background:
-    radial-gradient(640px 240px at 0% 100%, rgba(197, 160, 89, 0.1), transparent 50%),
-    linear-gradient(180deg, #10161d 0%, #0c1218 100%);
+  background: linear-gradient(180deg, #10140f 0%, #080b10 100%);
+}
+
+.surface-home-consult {
+  background: linear-gradient(180deg, #0b1016 0%, #0c1218 100%);
 }
 
 .surface-faq {
-  background: linear-gradient(180deg, #0a0e13 0%, #080b10 100%);
+  background: linear-gradient(180deg, #0c1218 0%, #080b10 100%);
 }
 
 .surface-youth {

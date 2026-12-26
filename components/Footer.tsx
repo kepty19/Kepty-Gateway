@@ -3,7 +3,7 @@ import { SITE } from "@/lib/site";
 
 export function Footer() {
   return (
-    <footer className="border-t border-white/10 bg-[#07101a] px-5 py-12 md:px-10">
+    <footer className="border-t border-white/10 bg-[#080b10] px-5 py-12 md:px-10">
       <div className="mx-auto flex max-w-page flex-col gap-10 md:flex-row md:justify-between">
         <div>
           <p className="mb-3 font-mincho text-sm tracking-[0.08em] text-gold">Kepty Global Gateway</p>

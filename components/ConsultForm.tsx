@@ -8,6 +8,7 @@ type Props = {
   title: string;
   lede: string;
   context: string;
+  surface?: string;
 };
 
 type Field = {
@@ -34,7 +35,7 @@ function messageFor(field: Field, value: string) {
   return "";
 }
 
-export function ConsultForm({ id = "consult", title, lede, context }: Props) {
+export function ConsultForm({ id = "consult", title, lede, context, surface = "surface-consult" }: Props) {
   const uid = useId();
   const [status, setStatus] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [errors, setErrors] = useState<Record<string, string>>({});
@@ -99,7 +100,7 @@ export function ConsultForm({ id = "consult", title, lede, context }: Props) {
   const errorCount = Object.keys(errors).length;
 
   return (
-    <section id={id} className="surface-consult scroll-mt-28 px-5 py-20 md:px-10">
+    <section id={id} className={`${surface} scroll-mt-28 px-5 py-20 md:px-10`}>
       <div className="mx-auto grid min-w-0 max-w-page gap-12 md:grid-cols-2">
         <div>
           <p className="section-label">お問い合わせ</p>
