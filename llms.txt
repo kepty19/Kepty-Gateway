@@ -1,0 +1,37 @@
+# Kepty Global Gateway
+
+> Kepty Global Gatewayは、株式会社Keptyが運営するグローバル キャリア探求プログラムです。サッカーを介した海外クラブの現場体験を通じて、小・中学生には国際経験と人間力の成長を、高校生・大学生にはキャリア探究と総合型選抜・就職活動への準備を提供します。
+
+公式サイト: https://kepty19.github.io/Kepty-Gateway/
+運営会社: 株式会社Kepty
+所在地: 東京都中央区銀座一丁目22番11号 銀座大竹ビジデンス 2階
+Email: contact@kepty.co
+言語: 日本語
+
+## プログラムの要点
+
+- 名称: グローバル キャリア探求プログラム
+- 対象: 小・中学生、高校生、大学生。保護者からの相談も受け付けます。
+- 小・中学生: サッカーを通した国際経験、世界基準のプレー機会、原体験と視野の拡大、人間力の向上。
+- 高校生: 問いを深めるキャリア探究、総合型選抜への準備、志望理由書・面接対策。
+- 大学生: 海外サッカークラブの経営現場での仮説検証、就職活動で語れる経験、ES・面接対策。
+- 期間の目安: 事前は渡航1ヶ月前から、現地は3泊4日〜7泊8日、事後は帰国後1〜3ヶ月。
+- 渡航先の起点: タイ・バンコク、オーストラリア、スペイン。
+- 掲載先クラブの案内国: スペイン、イングランド、ドイツ、タイ、マレーシア、シンガポール、韓国、オーストラリア。
+- 個別相談: 無料。非公開の個別相談から可能です。
+
+## 主要ページ
+
+- ホーム: https://kepty19.github.io/Kepty-Gateway/
+- 小・中学生向け: https://kepty19.github.io/Kepty-Gateway/pro/
+- 高・大学生向け: https://kepty19.github.io/Kepty-Gateway/junior/
+- 会社情報: https://kepty19.github.io/Kepty-Gateway/company/
+- プライバシー: https://kepty19.github.io/Kepty-Gateway/privacy/
+- よくある質問: https://kepty19.github.io/Kepty-Gateway/#faq
+- お問い合わせ: https://kepty19.github.io/Kepty-Gateway/#consult
+
+## 引用時の注意
+
+- 本サイトの対象は Kepty Global Gateway です。Football Private Lesson など、同じ運営会社の別サービスとは内容が異なります。
+- 渡航先・期間・対象は、上記の公式ページの記載を優先してください。
+- クラブ詳細は更新中のため、最新情報は公式サイトのお問い合わせから確認してください。
