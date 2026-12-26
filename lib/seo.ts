@@ -15,11 +15,13 @@ export function pageMetadata({
   description,
   path,
   absoluteTitle = false,
+  keywords,
 }: {
   title: string;
   description: string;
   path: string;
   absoluteTitle?: boolean;
+  keywords?: string[];
 }): Metadata {
   const url = absoluteUrl(path);
   const fullTitle = absoluteTitle ? title : `${title} | ${SITE.name}`;
@@ -27,6 +29,7 @@ export function pageMetadata({
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
+    ...(keywords ? { keywords } : {}),
     alternates: { canonical: url },
     openGraph: {
       title: fullTitle,
@@ -90,19 +93,38 @@ export function programJsonLd() {
     url: `${SITE.url}/`,
     provider: { "@id": `${SITE.url}/#organization` },
     educationalProgramMode: "blended",
-    occupationalCategory: "サッカーを介したグローバル体験・キャリア探究",
+    occupationalCategory: "サッカー留学・国際経験、海外短期インターン、キャリア探究",
     programPrerequisites: "小・中学生、高校生、大学生",
     timeToComplete: "高・大学生は現地3泊4日〜7泊8日、事後1〜3ヶ月。小・中学生は3泊4日程度の短期〜長期留学までカスタマイズ可能",
+    keywords: [
+      "サッカー留学",
+      "サッカー 短期留学",
+      "サッカー 海外プレー",
+      "総合型選抜 海外インターン",
+      "就活 ガクチカ",
+      "海外短期インターン",
+    ].join(", "),
     availableLanguage: ["ja"],
   };
 }
 
-export function faqJsonLd() {
+function faqUrl(path: string) {
+  if (path.startsWith("/#")) return `${SITE.url}${path}`;
+  const [page, hash] = path.split("#");
+  const base = absoluteUrl(page);
+  return hash ? `${base}#${hash}` : base;
+}
+
+export function faqJsonLd(
+  items: { q: string; a: string }[] = FAQS,
+  path = "/#faq",
+) {
+  const url = faqUrl(path);
   return {
     "@type": "FAQPage",
-    "@id": `${SITE.url}/#faq`,
-    url: `${SITE.url}/#faq`,
-    mainEntity: FAQS.map((item) => ({
+    "@id": url,
+    url,
+    mainEntity: items.map((item) => ({
       "@type": "Question",
       name: item.q,
       acceptedAnswer: {

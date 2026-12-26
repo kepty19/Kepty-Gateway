@@ -1,13 +1,17 @@
 import { FAQS } from "@/data/faq";
 
-export function Faq() {
+export function Faq({
+  items = FAQS,
+}: {
+  items?: { q: string; a: string }[];
+}) {
   return (
     <section id="faq" className="surface-faq scroll-mt-28 px-5 py-24 md:px-10">
       <div className="mx-auto max-w-page">
         <p className="section-label">質問</p>
         <h2 className="mt-4 font-mincho text-3xl md:text-4xl">よくある質問</h2>
         <div className="mt-12 grid gap-3">
-          {FAQS.map((item, index) => (
+          {items.map((item, index) => (
             <details key={item.q} className="faq-item border border-white/10 bg-charcoal/50 px-5">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-5 font-mincho text-lg md:text-xl">
                 <span className="flex gap-4">

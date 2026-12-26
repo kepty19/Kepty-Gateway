@@ -1,5 +1,6 @@
 import { ConsultForm } from "@/components/ConsultForm";
 import { Faq } from "@/components/Faq";
+import { GuideLinks } from "@/components/GuideLinks";
 import { JsonLd } from "@/components/JsonLd";
 import { ProgramStory } from "@/components/ProgramStory";
 import { PROGRAM } from "@/data/program";
@@ -46,6 +47,7 @@ export default function HomePage() {
       </section>
 
       <ProgramStory />
+      <GuideLinks />
 
       <ConsultForm
         title="お問い合わせ"

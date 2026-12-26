@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ConsultForm } from "@/components/ConsultForm";
 import { CountryGuide } from "@/components/CountryGuide";
 import { JsonLd } from "@/components/JsonLd";
@@ -8,10 +9,18 @@ import { withBasePath } from "@/lib/paths";
 import { breadcrumbJsonLd, graphJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "小・中学生向けサッカー国際経験プログラム",
+  title: "小・中学生向けサッカー留学・国際経験プログラム",
   description:
-    "小・中学生向けのグローバル キャリア探求プログラム。サッカーを通した国際経験、世界基準のプレー機会、原体験と視野の拡大、人間力の成長を届けます。",
+    "サッカー留学や海外でのプレーを考える小・中学生向け。現地の大会・練習参加を通した国際経験と、短期から長期までのカスタマイズを案内します。",
   path: "/pro/",
+  keywords: [
+    "サッカー留学",
+    "サッカー 短期留学",
+    "サッカー 海外プレー",
+    "サッカー 海外 練習参加",
+    "サッカー 国際経験",
+    "小中学生 サッカー",
+  ],
 });
 
 function CulturePlayIcon() {
@@ -97,6 +106,13 @@ export default function ProPage() {
           <h1 className="mt-4 max-w-3xl font-mincho text-4xl leading-tight md:text-5xl">国際経験を積む</h1>
           <p className="mt-6 max-w-2xl leading-relaxed text-mute">
             若年期の国際体験を、サッカーを通して提供します。子供の頃に様々な人種や文化、環境を体感することで、人間力の成長やその後のグローバルキャリア形成へつなげるプログラムです。
+          </p>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-mute">
+            サッカー留学や海外でのプレーを検討している方は、
+            <Link href="/soccer-ryugaku/" className="text-sand underline-offset-4 hover:underline">
+              サッカー留学の案内
+            </Link>
+            もご覧ください。
           </p>
         </div>
       </section>

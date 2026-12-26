@@ -18,6 +18,12 @@ export function Footer() {
           <Link href="/junior/" className="hover:text-gold">
             高・大学生向け
           </Link>
+          <Link href="/soccer-ryugaku/" className="hover:text-gold">
+            サッカー留学の案内
+          </Link>
+          <Link href="/overseas-intern/" className="hover:text-gold">
+            海外短期インターン
+          </Link>
           <Link href="/#faq" className="hover:text-gold">
             よくある質問
           </Link>

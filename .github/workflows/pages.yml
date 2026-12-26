@@ -44,7 +44,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           rsync -a out/ ./
-          paths=(.nojekyll CNAME index.html index.txt 404.html 404 sitemap.xml robots.txt llms.txt favicon.ico _next assets flags pro junior company privacy)
+          paths=(.nojekyll CNAME index.html index.txt 404.html 404 sitemap.xml robots.txt llms.txt favicon.ico _next assets flags pro junior company privacy soccer-ryugaku overseas-intern)
           existing=()
           for path in "${paths[@]}"; do
             if [ -e "$path" ]; then

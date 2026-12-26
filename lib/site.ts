@@ -7,7 +7,7 @@ export const SITE = {
   line: "",
   locale: "ja_JP",
   description:
-    "Kepty Global Gatewayは、サッカーを介したグローバル体験を提供するプログラムです。小・中学生には国際経験と人間力の成長を、高・大学生にはキャリア探究と総合型選抜・就職活動への準備を、一気通貫で届けます。",
+    "Kepty Global Gatewayは、サッカーを介したグローバル体験を提供するプログラムです。小・中学生にはサッカー留学や国際経験を、高・大学生には総合型選抜や就活の武器になる海外短期インターンを届けます。",
 };
 
 export function absoluteUrl(path = "/") {
