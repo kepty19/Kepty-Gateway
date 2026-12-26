@@ -55,10 +55,10 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     images: [
       {
-        url: assetUrl("/assets/hero-pitch.jpg"),
-        width: 1200,
-        height: 630,
-        alt: "Kepty Global Gateway グローバル キャリア探求プログラム",
+        url: assetUrl("/assets/coach-play-03.jpg"),
+        width: 720,
+        height: 479,
+        alt: "サッカーの現場でプレーする選手たち",
       },
     ],
     locale: SITE.locale,
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Kepty Global Gateway | グローバル キャリア探求プログラム",
     description: SITE.description,
-    images: [assetUrl("/assets/hero-pitch.jpg")],
+    images: [assetUrl("/assets/coach-play-03.jpg")],
   },
 };
 

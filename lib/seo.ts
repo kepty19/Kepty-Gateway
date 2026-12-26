@@ -4,10 +4,10 @@ import { PROGRAM, PURPOSE } from "@/data/program";
 import { SITE, absoluteUrl, assetUrl } from "@/lib/site";
 
 const OG_IMAGE = {
-  url: assetUrl("/assets/hero-pitch.jpg"),
-  width: 1200,
-  height: 630,
-  alt: "Kepty Global Gateway グローバル キャリア探求プログラム",
+  url: assetUrl("/assets/coach-play-03.jpg"),
+  width: 720,
+  height: 479,
+  alt: "サッカーの現場でプレーする選手たち",
 };
 
 export function pageMetadata({
