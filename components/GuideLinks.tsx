@@ -9,11 +9,10 @@ export function GuideLinks() {
   return (
     <section id="guides" className="surface-overview scroll-mt-28 px-5 py-24 md:px-10">
       <div className="mx-auto min-w-0 max-w-page">
-        <p className="section-label">案内</p>
-        <h2 className="mt-4 font-mincho text-3xl leading-snug md:text-4xl">目的に合わせて案内を見る</h2>
+        <p className="section-label">概要</p>
+        <h2 className="mt-4 font-mincho text-3xl leading-snug md:text-4xl">年代と目的に合わせた利用</h2>
         <p className="mt-4 max-w-2xl text-sm leading-relaxed text-mute md:text-base">
-          {BUSINESS.lede}
-          サッカー留学や海外短期インターンという言葉で探している方も、年代ごとの入口から内容を確認できます。
+          我々は、グローバルキャリア探求プログラムを通じて、年代や目的に応じた海外体験を提供しております。サッカー留学や海外短期インターンをご検討の方も、年代ごとの入口から内容をご確認いただけます。
         </p>
 
         <div id="business" className="mt-12 grid scroll-mt-28 gap-5 md:grid-cols-2">
