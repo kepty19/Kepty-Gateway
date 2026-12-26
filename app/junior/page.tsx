@@ -47,7 +47,7 @@ export default function JuniorPage() {
           <PageTrail
             items={[
               { href: "/", label: "ホーム" },
-              { href: "/#business", label: "サービス概要" },
+              { href: "/#business", label: "案内" },
               { label: "高・大学生向け" },
             ]}
           />
