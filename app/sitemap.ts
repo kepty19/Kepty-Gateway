@@ -1,11 +1,18 @@
 import type { MetadataRoute } from "next";
-import { SITE } from "@/lib/site";
+import { absoluteUrl } from "@/lib/site";
+
+const PAGES: { path: string; priority: number }[] = [
+  { path: "/", priority: 1 },
+  { path: "/pro/", priority: 0.9 },
+  { path: "/junior/", priority: 0.9 },
+  { path: "/company/", priority: 0.6 },
+  { path: "/privacy/", priority: 0.3 },
+];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return ["", "/pro/", "/junior/", "/company/", "/privacy/"].map((path) => ({
-    url: `${SITE.url}${path}`,
-    lastModified: new Date(),
-    changeFrequency: "weekly",
-    priority: path === "" ? 1 : 0.8,
+  return PAGES.map((page) => ({
+    url: absoluteUrl(page.path),
+    changeFrequency: page.path === "/" ? "weekly" : "monthly",
+    priority: page.priority,
   }));
 }

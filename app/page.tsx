@@ -1,16 +1,33 @@
 import { ConsultForm } from "@/components/ConsultForm";
-import { ProgramStory } from "@/components/ProgramStory";
 import { Faq } from "@/components/Faq";
+import { JsonLd } from "@/components/JsonLd";
+import { ProgramStory } from "@/components/ProgramStory";
 import { PROGRAM } from "@/data/program";
 import { withBasePath } from "@/lib/paths";
+import { breadcrumbJsonLd, faqJsonLd, graphJsonLd, pageMetadata, programJsonLd } from "@/lib/seo";
+import { SITE } from "@/lib/site";
+
+export const metadata = pageMetadata({
+  title: "Kepty Global Gateway | グローバル キャリア探求プログラム",
+  description: SITE.description,
+  path: "/",
+  absoluteTitle: true,
+});
 
 export default function HomePage() {
   return (
-    <main>
+    <main id="main-content">
+      <JsonLd
+        data={graphJsonLd([
+          programJsonLd(),
+          faqJsonLd(),
+          breadcrumbJsonLd([{ name: "ホーム", path: "/" }]),
+        ])}
+      />
       <section className="relative min-h-screen overflow-hidden">
         <img
           src={withBasePath("/assets/coach-play-03.jpg")}
-          alt=""
+          alt="サッカーの現場でプレーする選手たち"
           className="absolute inset-0 h-full w-full object-cover object-[center_62%] opacity-50 grayscale"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-ink/35 via-[#081018]/70 to-ink" />

@@ -10,15 +10,30 @@ export function Footer() {
           <p className="max-w-md text-sm leading-relaxed text-mute">
             唯一無二の体験を、グローバルの場で。
           </p>
+          <p className="mt-3 max-w-md text-sm leading-relaxed text-mute">
+            サッカーを介したグローバル体験を、小・中学生から大学生まで届けます。運営は{SITE.company}です。
+          </p>
         </div>
-        <div className="flex flex-wrap gap-x-8 gap-y-2 font-mincho text-[0.82rem] tracking-[0.06em] text-mute">
+        <nav aria-label="フッター" className="flex flex-wrap gap-x-8 gap-y-2 font-mincho text-[0.82rem] tracking-[0.06em] text-mute">
+          <Link href="/pro/" className="hover:text-gold">
+            小・中学生向け
+          </Link>
+          <Link href="/junior/" className="hover:text-gold">
+            高・大学生向け
+          </Link>
+          <Link href="/#faq" className="hover:text-gold">
+            よくある質問
+          </Link>
+          <Link href="/#consult" className="hover:text-gold">
+            お問い合わせ
+          </Link>
           <Link href="/company/" className="hover:text-gold">
             会社情報
           </Link>
           <Link href="/privacy/" className="hover:text-gold">
             プライバシー
           </Link>
-        </div>
+        </nav>
       </div>
       <p className="mx-auto mt-10 max-w-page break-words font-latin text-[0.62rem] tracking-[0.08em] text-mute/70 sm:tracking-[0.14em]">
         © {new Date().getFullYear()} {SITE.company} All rights reserved.

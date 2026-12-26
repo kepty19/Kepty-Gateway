@@ -41,6 +41,20 @@ select {
   background: rgba(197, 160, 89, 0.35);
 }
 
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 80;
+  background: #c5a059;
+  color: #07090d;
+  padding: 0.5rem 0.85rem;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
 .grain {
   pointer-events: none;
   position: fixed;

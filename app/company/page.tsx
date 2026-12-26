@@ -1,12 +1,15 @@
-import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { JsonLd } from "@/components/JsonLd";
 import { PageTrail } from "@/components/PageTrail";
+import { breadcrumbJsonLd, graphJsonLd, organizationJsonLd, pageMetadata } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "会社情報",
-  description: "株式会社Keptyの会社情報。",
-};
+  description:
+    "株式会社Keptyの会社情報。Kepty Global Gateway（グローバル キャリア探求プログラム）を運営しています。所在地は東京都中央区銀座一丁目22番11号 銀座大竹ビジデンス 2階。",
+  path: "/company/",
+});
 
 function Fact({
   label,
@@ -25,7 +28,16 @@ function Fact({
 
 export default function CompanyPage() {
   return (
-    <main className="pt-24">
+    <main id="main-content" className="pt-24">
+      <JsonLd
+        data={graphJsonLd([
+          organizationJsonLd(),
+          breadcrumbJsonLd([
+            { name: "ホーム", path: "/" },
+            { name: "会社情報", path: "/company/" },
+          ]),
+        ])}
+      />
       <section className="surface-purpose px-5 py-16 md:px-10 md:py-20">
         <div className="mx-auto max-w-page">
           <PageTrail items={[{ href: "/", label: "ホーム" }, { label: "会社情報" }]} />

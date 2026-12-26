@@ -1,12 +1,26 @@
-import type { Metadata } from "next";
+import { JsonLd } from "@/components/JsonLd";
 import { PageTrail } from "@/components/PageTrail";
+import { breadcrumbJsonLd, graphJsonLd, pageMetadata } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 
-export const metadata: Metadata = { title: "プライバシー" };
+export const metadata = pageMetadata({
+  title: "プライバシー",
+  description:
+    "株式会社Keptyのプライバシーポリシー。お問い合わせで取得した氏名・メールアドレス・メッセージの利用目的と第三者提供について説明します。",
+  path: "/privacy/",
+});
 
 export default function PrivacyPage() {
   return (
-    <main className="pt-24">
+    <main id="main-content" className="pt-24">
+      <JsonLd
+        data={graphJsonLd([
+          breadcrumbJsonLd([
+            { name: "ホーム", path: "/" },
+            { name: "プライバシー", path: "/privacy/" },
+          ]),
+        ])}
+      />
       <section className="surface-purpose px-5 py-16 md:px-10 md:py-20">
         <div className="mx-auto max-w-page">
           <PageTrail items={[{ href: "/", label: "ホーム" }, { label: "プライバシー" }]} />

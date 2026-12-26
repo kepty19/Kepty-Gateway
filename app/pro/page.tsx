@@ -1,16 +1,18 @@
-import type { Metadata } from "next";
 import { ConsultForm } from "@/components/ConsultForm";
 import { CountryGuide } from "@/components/CountryGuide";
+import { JsonLd } from "@/components/JsonLd";
 import { PageTrail } from "@/components/PageTrail";
 import { YouthProgramFlow } from "@/components/YouthProgramFlow";
 import { PLAYER_VALUES } from "@/data/program";
 import { withBasePath } from "@/lib/paths";
+import { breadcrumbJsonLd, graphJsonLd, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "小・中学生向け",
+export const metadata = pageMetadata({
+  title: "小・中学生向けサッカー国際経験プログラム",
   description:
-    "小・中学生向けのグローバル キャリア探求プログラム。若年期の国際体験を、サッカーを通して提供します。",
-};
+    "小・中学生向けのグローバル キャリア探求プログラム。サッカーを通した国際経験、世界基準のプレー機会、原体験と視野の拡大、人間力の成長を届けます。",
+  path: "/pro/",
+});
 
 function CulturePlayIcon() {
   return (
@@ -67,11 +69,19 @@ export default function ProPage() {
   const values = PLAYER_VALUES.ages[0];
 
   return (
-    <main className="bg-[#080b10] pt-24">
+    <main id="main-content" className="bg-[#080b10] pt-24">
+      <JsonLd
+        data={graphJsonLd([
+          breadcrumbJsonLd([
+            { name: "ホーム", path: "/" },
+            { name: "小・中学生向け", path: "/pro/" },
+          ]),
+        ])}
+      />
       <section className="relative overflow-hidden px-5 py-16 md:px-10 md:py-20">
         <img
           src={withBasePath("/assets/coach-play-03.jpg")}
-          alt=""
+          alt="小・中学生向けプログラムのサッカー現場"
           className="absolute inset-0 h-full w-full object-cover opacity-25 grayscale"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#080b10]/70 via-[#080b10]/88 to-[#080b10]" />

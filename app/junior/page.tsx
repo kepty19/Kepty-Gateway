@@ -1,26 +1,36 @@
-import type { Metadata } from "next";
 import { ConsultForm } from "@/components/ConsultForm";
 import { CountryGuide } from "@/components/CountryGuide";
 import { Destinations } from "@/components/Destinations";
+import { JsonLd } from "@/components/JsonLd";
 import { PageTrail } from "@/components/PageTrail";
 import { ProgramFlow } from "@/components/ProgramFlow";
 import { ProgramValues } from "@/components/ProgramValues";
 import { ThemeExamples } from "@/components/ThemeExamples";
 import { withBasePath } from "@/lib/paths";
+import { breadcrumbJsonLd, graphJsonLd, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "高・大学生向け",
+export const metadata = pageMetadata({
+  title: "高・大学生向けキャリア探求・総合型選抜・就職活動",
   description:
-    "高校生・大学生向けのグローバル キャリア探求プログラム。海外クラブの現場で問いを深め、進路とキャリア形成へつなげる。",
-};
+    "高校生・大学生向けのグローバル キャリア探求プログラム。海外クラブの現場で問いを深め、総合型選抜や就職活動への準備までつなげる。",
+  path: "/junior/",
+});
 
 export default function JuniorPage() {
   return (
-    <main className="bg-[#080b10] pt-24">
+    <main id="main-content" className="bg-[#080b10] pt-24">
+      <JsonLd
+        data={graphJsonLd([
+          breadcrumbJsonLd([
+            { name: "ホーム", path: "/" },
+            { name: "高・大学生向け", path: "/junior/" },
+          ]),
+        ])}
+      />
       <section className="relative overflow-hidden px-5 py-16 md:px-10 md:py-20">
         <img
           src={withBasePath("/assets/coach-play-02.jpg")}
-          alt=""
+          alt="高・大学生向けプログラムの海外クラブ現場"
           className="absolute inset-0 h-full w-full object-cover opacity-25 grayscale"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#080b10]/70 via-[#080b10]/88 to-[#080b10]" />
