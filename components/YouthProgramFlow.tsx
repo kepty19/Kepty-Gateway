@@ -1,4 +1,21 @@
-const DAYS = ["1日目", "2日目", "3日目", "4日目"] as const;
+const DAYS = [
+  {
+    title: "1日目",
+    items: ["午前：日本の空港出発・移動", "午後：都市部の観光"],
+  },
+  {
+    title: "2日目",
+    items: ["午前：現地の大会・練習参加", "午後：現地の大会・練習参加"],
+  },
+  {
+    title: "3日目",
+    items: ["午前：現地の大会・練習参加", "午後：現地の大会・練習参加"],
+  },
+  {
+    title: "4日目",
+    items: ["午前：大会振り返り・都市部の観光", "午後：移動・日本の空港到着"],
+  },
+] as const;
 
 export function YouthProgramFlow() {
   return (
@@ -13,12 +30,17 @@ export function YouthProgramFlow() {
             aria-hidden
           />
           {DAYS.map((day) => (
-            <li key={day} className="relative pb-12 pl-8 last:pb-0 md:pb-0 md:pl-0 md:pt-8">
+            <li key={day.title} className="relative pb-12 pl-8 last:pb-0 md:pb-0 md:pl-0 md:pt-8">
               <span
                 className="absolute left-0 top-1.5 h-2.5 w-2.5 rounded-full border border-gold bg-ink md:top-0"
                 aria-hidden
               />
-              <h3 className="font-mincho text-2xl">{day}</h3>
+              <h3 className="font-mincho text-2xl">{day.title}</h3>
+              <ul className="mt-4 space-y-2 text-sm leading-relaxed text-mute md:text-[0.95rem]">
+                {day.items.map((item) => (
+                  <li key={item}>・{item}</li>
+                ))}
+              </ul>
             </li>
           ))}
         </ol>

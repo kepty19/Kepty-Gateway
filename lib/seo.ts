@@ -92,7 +92,7 @@ export function programJsonLd() {
     educationalProgramMode: "blended",
     occupationalCategory: "サッカーを介したグローバル体験・キャリア探究",
     programPrerequisites: "小・中学生、高校生、大学生",
-    timeToComplete: "現地3泊4日〜7泊8日、事後1〜3ヶ月",
+    timeToComplete: "高・大学生は現地3泊4日〜7泊8日、事後1〜3ヶ月。小・中学生は3泊4日程度の短期〜長期留学までカスタマイズ可能",
     availableLanguage: ["ja"],
   };
 }
