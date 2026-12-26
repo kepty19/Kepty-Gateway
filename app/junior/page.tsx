@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ConsultForm } from "@/components/ConsultForm";
+import { CountryGuide } from "@/components/CountryGuide";
 import { PageTrail } from "@/components/PageTrail";
 import { ProgramFlow } from "@/components/ProgramFlow";
 import { ProgramValues } from "@/components/ProgramValues";
@@ -41,6 +42,13 @@ export default function JuniorPage() {
       <ProgramValues />
       <ProgramFlow />
       <ThemeExamples />
+
+      <section id="countries" className="scroll-mt-28 bg-[#10140f] px-5 py-20 md:px-10">
+        <div className="mx-auto min-w-0 max-w-page">
+          <h2 className="mb-10 font-mincho text-3xl md:text-4xl">掲載先のクラブ</h2>
+          <CountryGuide />
+        </div>
+      </section>
 
       <ConsultForm
         title="質問・相談"

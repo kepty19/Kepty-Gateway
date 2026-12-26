@@ -98,7 +98,7 @@ export default function ProPage() {
             異文化でのプレーや生活を通じ、キャリアの早い段階で原体験と視野の幅を築きます。
           </p>
 
-          <h3 className="mt-14 font-mincho text-2xl leading-snug md:text-3xl">この年代で得られること</h3>
+          <h3 className="mt-14 font-mincho text-2xl leading-snug md:text-3xl">プログラムを通して得られること</h3>
           <div className="mt-8 grid gap-4 md:grid-cols-2">
             {values.points.map((point, index) => {
               const Icon = VALUE_ICONS[index];
