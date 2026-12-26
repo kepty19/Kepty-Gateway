@@ -46,9 +46,11 @@ export function CountryGuide() {
         ))}
       </div>
 
-      <div className="mt-8 flex items-center gap-4">
-        {selected ? <Flag code={selected.flag} name={selected.name} size="lg" /> : null}
-        <h3 className="font-mincho text-3xl">{country}</h3>
+      <div className="mt-10 border-t border-sand/25 pt-10">
+        <div className="flex items-center gap-4">
+          {selected ? <Flag code={selected.flag} name={selected.name} size="lg" /> : null}
+          <h3 className="font-mincho text-3xl">{country}</h3>
+        </div>
       </div>
 
       <section className="mt-8 border border-white/10 bg-ink/35 p-6 md:p-8">
