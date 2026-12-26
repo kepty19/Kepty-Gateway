@@ -35,6 +35,15 @@ jobs:
             cp CNAME out/CNAME
           fi
           touch out/.nojekyll
+          mkdir -p out/Kepty-Gateway
+          for dir in _next assets flags; do
+            if [ -d "out/$dir" ]; then
+              rsync -a "out/$dir" out/Kepty-Gateway/
+            fi
+          done
+          if [ -f out/favicon.ico ]; then
+            cp out/favicon.ico out/Kepty-Gateway/favicon.ico
+          fi
       - name: Publish static site to main
         continue-on-error: true
         run: |
@@ -43,7 +52,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           rsync -a out/ ./
-          paths=(.nojekyll CNAME index.html index.txt 404.html 404 sitemap.xml robots.txt llms.txt favicon.ico _next assets flags pro junior company privacy soccer-ryugaku overseas-intern)
+          paths=(.nojekyll CNAME index.html index.txt 404.html 404 sitemap.xml robots.txt llms.txt favicon.ico _next assets flags pro junior company privacy soccer-ryugaku overseas-intern Kepty-Gateway)
           existing=()
           for path in "${paths[@]}"; do
             if [ -e "$path" ]; then
