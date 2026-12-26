@@ -10,9 +10,6 @@ export function Footer() {
           <p className="max-w-md text-sm leading-relaxed text-mute">
             唯一無二の体験を、グローバルの場で。
           </p>
-          <p className="mt-3 max-w-md text-sm leading-relaxed text-mute">
-            サッカーを介したグローバル体験を、小・中学生から大学生まで届けます。運営は{SITE.company}です。
-          </p>
         </div>
         <nav aria-label="フッター" className="flex flex-wrap gap-x-8 gap-y-2 font-mincho text-[0.82rem] tracking-[0.06em] text-mute">
           <Link href="/pro/" className="hover:text-gold">
