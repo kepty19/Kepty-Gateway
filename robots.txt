@@ -46,4 +46,4 @@ Allow: /
 User-Agent: YouBot
 Allow: /
 
-Sitemap: https://kepty19.github.io/Kepty-Gateway/sitemap.xml
+Sitemap: https://keptyglobal.com/sitemap.xml

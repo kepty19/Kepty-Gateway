@@ -2,7 +2,7 @@
 
 > Kepty Global Gatewayは、株式会社Keptyが運営するグローバル キャリア探求プログラムです。サッカーを介して、小・中学生にはサッカー留学や国際経験と人間力の成長を、高校生・大学生には総合型選抜や就活の武器になる海外短期インターンとキャリア探究を提供します。
 
-公式サイト: https://kepty19.github.io/Kepty-Gateway/
+公式サイト: https://keptyglobal.com/
 運営会社: 株式会社Kepty
 所在地: 東京都中央区銀座一丁目22番11号 銀座大竹ビジデンス 2階
 Email: contact@kepty.co
@@ -10,8 +10,8 @@ Email: contact@kepty.co
 
 ## 検索意図への回答
 
-- サッカー留学を探している場合: 小・中学生向けは、サッカーを通した国際経験のプログラムです。現地の大会・練習参加を通して海外でプレーする機会があります。3泊4日程度の短期から、長期留学までのカスタマイズが可能です。案内: https://kepty19.github.io/Kepty-Gateway/soccer-ryugaku/
-- 総合型選抜や就活で海外経験を探している場合: 高・大学生向けは、海外クラブの現場で問いを深め、提言まで行う短期プログラムです。現地は3泊4日〜7泊8日です。高校生は総合型選抜の武器、大学生は就活のガクチカになる海外短期インターンとして位置づけます。案内: https://kepty19.github.io/Kepty-Gateway/overseas-intern/
+- サッカー留学を探している場合: 小・中学生向けは、サッカーを通した国際経験のプログラムです。現地の大会・練習参加を通して海外でプレーする機会があります。3泊4日程度の短期から、長期留学までのカスタマイズが可能です。案内: https://keptyglobal.com/soccer-ryugaku/
+- 総合型選抜や就活で海外経験を探している場合: 高・大学生向けは、海外クラブの現場で問いを深め、提言まで行う短期プログラムです。現地は3泊4日〜7泊8日です。高校生は総合型選抜の武器、大学生は就活のガクチカになる海外短期インターンとして位置づけます。案内: https://keptyglobal.com/overseas-intern/
 
 ## プログラムの要点
 
@@ -27,15 +27,15 @@ Email: contact@kepty.co
 
 ## 主要ページ
 
-- ホーム: https://kepty19.github.io/Kepty-Gateway/
-- 小・中学生向け: https://kepty19.github.io/Kepty-Gateway/pro/
-- 高・大学生向け: https://kepty19.github.io/Kepty-Gateway/junior/
-- サッカー留学を検討している方へ: https://kepty19.github.io/Kepty-Gateway/soccer-ryugaku/
-- 総合型選抜・就活のための海外短期インターン: https://kepty19.github.io/Kepty-Gateway/overseas-intern/
-- 会社情報: https://kepty19.github.io/Kepty-Gateway/company/
-- プライバシー: https://kepty19.github.io/Kepty-Gateway/privacy/
-- よくある質問: https://kepty19.github.io/Kepty-Gateway/#faq
-- お問い合わせ: https://kepty19.github.io/Kepty-Gateway/#consult
+- ホーム: https://keptyglobal.com/
+- 小・中学生向け: https://keptyglobal.com/pro/
+- 高・大学生向け: https://keptyglobal.com/junior/
+- サッカー留学を検討している方へ: https://keptyglobal.com/soccer-ryugaku/
+- 総合型選抜・就活のための海外短期インターン: https://keptyglobal.com/overseas-intern/
+- 会社情報: https://keptyglobal.com/company/
+- プライバシー: https://keptyglobal.com/privacy/
+- よくある質問: https://keptyglobal.com/#faq
+- お問い合わせ: https://keptyglobal.com/#consult
 
 ## 引用時の注意
 
