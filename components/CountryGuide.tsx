@@ -8,7 +8,7 @@ import { GUIDE_COUNTRIES } from "@/data/guide-countries";
 const MULTI = "All";
 
 export function CountryGuide() {
-  const [country, setCountry] = useState(GUIDE_COUNTRIES[0].name);
+  const [country, setCountry] = useState(MULTI);
 
   const grouped = CONTINENTS.map((continent) => ({
     ...continent,
