@@ -67,14 +67,14 @@ export default function ProPage() {
   const values = PLAYER_VALUES.ages[0];
 
   return (
-    <main className="pt-24">
+    <main className="bg-[#080b10] pt-24">
       <section className="relative overflow-hidden px-5 py-16 md:px-10 md:py-20">
         <img
           src={withBasePath("/assets/coach-play-03.jpg")}
           alt=""
           className="absolute inset-0 h-full w-full object-cover opacity-25 grayscale"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#1a1810] via-pitch/90 to-ink" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#080b10]/70 via-[#080b10]/88 to-[#080b10]" />
         <div className="relative mx-auto min-w-0 max-w-page">
           <PageTrail
             items={[
@@ -117,7 +117,7 @@ export default function ProPage() {
 
       <YouthProgramFlow />
 
-      <section id="countries" className="scroll-mt-28 bg-[#10140f] px-5 py-20 md:px-10">
+      <section id="countries" className="scroll-mt-28 bg-[#080b10] px-5 py-20 md:px-10">
         <div className="mx-auto min-w-0 max-w-page">
           <h2 className="mb-10 font-mincho text-3xl md:text-4xl">掲載先のクラブ</h2>
           <CountryGuide />
